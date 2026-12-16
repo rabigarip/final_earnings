@@ -910,13 +910,13 @@
       "h1_head": "Leejam Sports Company SJSC (1830)",
       "h3_head": "1830 Overview"
     },
-    "titlesLastPrice": "76.00",
+    "titlesLastPrice": "76.80",
     "pageInstrument": {
       "symbol": "1830",
       "fullName": "Leejam Sports Company SJSC",
       "displayName": "Leejam Sports",
       "isCrypto": false,
-      "changePcr": -0.72,
+      "changePcr": 1.05,
       "subMenu": "",
       "proNewsPreviewCount": 0
     },
@@ -1015,13 +1015,13 @@
     ],
     "geoCountryCode": "US",
     "geoCountryOverridden": false,
-    "geoRegionCode": "IA",
+    "geoRegionCode": "VA",
     "geoRegionOverridden": false,
     "cfIp": "",
     "cfCity": "",
     "cfCountry": "",
     "cfDevice": "",
-    "renderedAt": 1797381451172,
+    "renderedAt": 1797435172908,
     "isNoAdsPageException": false,
     "isNoWSException": false,
     "isNoFabException": false,
@@ -1068,7 +1068,7 @@
   "abTestingStore": {
     "tiktokWallVariant": null,
     "experiments": {
-      "navbarcta": 0
+      "navbarcta": 1
     }
   },
   "uiConfigStore": {
@@ -2447,26 +2447,6 @@
       {
         "children": [
           {
-            "title": "Blog",
-            "href": "https://www.investing.com/blog/"
-          },
-          {
-            "title": "Mobile",
-            "href": "https://www.investing.com/mobile/"
-          },
-          {
-            "title": "Portfolio",
-            "href": "https://www.investing.com/portfolio/"
-          },
-          {
-            "title": "Widgets",
-            "href": "https://www.investing.com/webmaster-tools/"
-          }
-        ]
-      },
-      {
-        "children": [
-          {
             "title": "About Us",
             "href": "https://www.investing.com/about-us/"
           },
@@ -2483,147 +2463,155 @@
             "href": "https://www.investing.com/lp/authors"
           }
         ]
+      },
+      {
+        "children": [
+          {
+            "title": "Blog",
+            "href": "https://www.investing.com/blog/"
+          },
+          {
+            "title": "Mobile",
+            "href": "https://www.investing.com/mobile/"
+          },
+          {
+            "title": "Portfolio",
+            "href": "https://www.investing.com/portfolio/"
+          },
+          {
+            "title": "Widgets",
+            "href": "https://www.investing.com/webmaster-tools/"
+          }
+        ]
       }
     ]
   },
   "newsStore": {
     "_relatedPairs": {
-      "5088507": [
+      "5088259": [
         {
           "is_primary": 0,
-          "pair_change_numeric": "-0.39",
-          "pair_id": 977759,
-          "pair_link": "/equities/alimentation-couche-tard-inc",
+          "pair_change_numeric": "-0.3",
+          "pair_id": 32372,
+          "pair_link": "/equities/mondelez-international-inc",
           "pair_type": "Equities",
-          "stock_symbol": "ATD",
-          "pair_name_export": "Alimentation Couche Tard Inc",
-          "pair_name_export_trans": "Alimentation Couche Tard Inc",
-          "pair_change_percent": "-0.45",
-          "pair_name_synonym": "Alimentation Couche Tard"
+          "stock_symbol": "MDLZ",
+          "pair_name_export": "Mondelez International Inc",
+          "pair_name_export_trans": "Mondelez International Inc",
+          "pair_change_percent": "-0.47",
+          "pair_name_synonym": "Mondelez International"
         }
       ],
-      "5088535": [
+      "5088260": [
         {
           "is_primary": 0,
-          "pair_change_numeric": "-2.06",
-          "pair_id": 8359,
-          "pair_link": "/equities/united-health-group",
+          "pair_change_numeric": "-0.38",
+          "pair_id": 1153093,
+          "pair_link": "/equities/bellring-brands-llc",
           "pair_type": "Equities",
-          "stock_symbol": "UNH",
-          "pair_name_export": "Unitedhealth Group",
-          "pair_name_export_trans": "Unitedhealth Group",
-          "pair_change_percent": "-0.61",
-          "pair_name_synonym": "UnitedHealth"
+          "stock_symbol": "BRBR",
+          "pair_name_export": "Bellring Brands LLC",
+          "pair_name_export_trans": "Bellring Brands LLC",
+          "pair_change_percent": "-2.13",
+          "pair_name_synonym": "Bellring"
         }
       ],
-      "5088596": [
+      "5088261": [
         {
           "is_primary": 0,
-          "pair_change_numeric": "-0.95",
-          "pair_id": 8706,
-          "pair_link": "/equities/westpac-banking-corporation",
+          "pair_change_numeric": "0.38",
+          "pair_id": 942669,
+          "pair_link": "/equities/freshpet-inc",
           "pair_type": "Equities",
-          "stock_symbol": "WBC",
-          "pair_name_export": "Westpac Banking Corp",
-          "pair_name_export_trans": "Westpac Banking Corp",
-          "pair_change_percent": "-2.74",
-          "pair_name_synonym": "Westpac Banking"
+          "stock_symbol": "FRPT",
+          "pair_name_export": "Freshpet Inc",
+          "pair_name_export_trans": "Freshpet Inc",
+          "pair_change_percent": "0.65",
+          "pair_name_synonym": "Freshpet Inc"
         }
       ],
-      "5088598": [
+      "5088264": [
         {
           "is_primary": 0,
-          "pair_change_numeric": "2.58",
-          "pair_id": 1212948,
-          "pair_link": "/equities/ge-vernova-llc",
+          "pair_change_numeric": "-0.45",
+          "pair_id": 16453,
+          "pair_link": "/equities/simplicity",
           "pair_type": "Equities",
-          "stock_symbol": "GEV",
-          "pair_name_export": "GE Vernova LLC",
-          "pair_name_export_trans": "GE Vernova LLC",
-          "pair_change_percent": "0.37",
-          "pair_name_synonym": "GE Vernova LLC"
+          "stock_symbol": "SMPL",
+          "pair_name_export": "Simply Good Foods Co",
+          "pair_name_export_trans": "Simply Good Foods Co",
+          "pair_change_percent": "-3.55",
+          "pair_name_synonym": "Simply Good Foods"
         }
       ],
-      "5088616": [
+      "5090477": [
         {
           "is_primary": 0,
-          "pair_change_numeric": "-0.02",
-          "pair_id": 3,
-          "pair_link": "/currencies/usd-jpy",
-          "pair_type": "currency",
-          "stock_symbol": "",
-          "pair_name_export": "US Dollar Japanese Yen",
-          "pair_name_export_trans": "US Dollar Japanese Yen",
-          "pair_change_percent": "-0.01",
-          "pair_name_synonym": "USD/JPY"
-        },
-        {
-          "is_primary": 0,
-          "pair_change_numeric": "-1055.21",
-          "pair_id": 178,
-          "pair_link": "/indices/japan-ni225",
-          "pair_type": "indice",
-          "stock_symbol": "JP225",
-          "pair_name_export": "Nikkei 225",
-          "pair_name_export_trans": "Nikkei 225",
-          "pair_change_percent": "-1.81",
-          "pair_name_synonym": "Nikkei 225"
+          "pair_change_numeric": "-0.99",
+          "pair_id": 1202897,
+          "pair_link": "/equities/sealsq",
+          "pair_type": "Equities",
+          "stock_symbol": "LAES",
+          "pair_name_export": "Sealsq Corp",
+          "pair_name_export_trans": "Sealsq Corp",
+          "pair_change_percent": "-24.72",
+          "pair_name_synonym": "Sealsq"
         }
       ],
-      "5088624": [
+      "5090486": [
         {
           "is_primary": 0,
-          "pair_change_numeric": "-18.56",
-          "pair_id": 20673,
-          "pair_link": "/equities/biglari-holdings-inc",
+          "pair_change_numeric": "-2.04",
+          "pair_id": 13569,
+          "pair_link": "/equities/first-solar-inc",
           "pair_type": "Equities",
-          "stock_symbol": "BH",
-          "pair_name_export": "Biglari Holdings Inc Class B",
-          "pair_name_export_trans": "Biglari Holdings Inc Class B",
-          "pair_change_percent": "-4.47",
-          "pair_name_synonym": "Biglari Holdings B"
+          "stock_symbol": "FSLR",
+          "pair_name_export": "First Solar Inc",
+          "pair_name_export_trans": "First Solar Inc",
+          "pair_change_percent": "-1.48",
+          "pair_name_synonym": "First Solar"
         }
       ],
-      "5088647": [
+      "5090496": [
         {
           "is_primary": 0,
-          "pair_change_numeric": "-0.21",
-          "pair_id": 1057998,
-          "pair_link": "/equities/industrial-logistics-properties",
+          "pair_change_numeric": "-2.09",
+          "pair_id": 13994,
+          "pair_link": "/equities/tesla-motors",
           "pair_type": "Equities",
-          "stock_symbol": "ILPT",
-          "pair_name_export": "Industrial Logistics Properties Trust",
-          "pair_name_export_trans": "Industrial Logistics Properties Trust",
-          "pair_change_percent": "-3.42",
-          "pair_name_synonym": "Industrial Logistics Properties"
+          "stock_symbol": "TSLA",
+          "pair_name_export": "Tesla Inc",
+          "pair_name_export_trans": "Tesla Inc",
+          "pair_change_percent": "-0.57",
+          "pair_name_synonym": "Tesla"
         }
       ],
-      "5088649": [
+      "5090503": [
         {
           "is_primary": 0,
-          "pair_change_numeric": "0.05",
-          "pair_id": 39244,
-          "pair_link": "/equities/new-york-community-bancorp",
+          "pair_change_numeric": "-0.17",
+          "pair_id": 16741,
+          "pair_link": "/equities/netlist",
           "pair_type": "Equities",
-          "stock_symbol": "FLG",
-          "pair_name_export": "Flagstar Bank National Association",
-          "pair_name_export_trans": "Flagstar Bank National Association",
-          "pair_change_percent": "0.55",
-          "pair_name_synonym": "Flagstar Bank"
+          "stock_symbol": "NLST",
+          "pair_name_export": "Netlist Inc",
+          "pair_name_export_trans": "Netlist Inc",
+          "pair_change_percent": "-3.47",
+          "pair_name_synonym": "Netlist"
         }
       ],
-      "5088650": [
+      "5090506": [
         {
           "is_primary": 0,
-          "pair_change_numeric": "-4.4",
-          "pair_id": 6497,
-          "pair_link": "/equities/nvidia-corp",
+          "pair_change_numeric": "0.008",
+          "pair_id": 1226098,
+          "pair_link": "/equities/cloudastructure",
           "pair_type": "Equities",
-          "stock_symbol": "NVDA",
-          "pair_name_export": "NVIDIA Corporation",
-          "pair_name_export_trans": "NVIDIA Corporation",
-          "pair_change_percent": "-3.56",
-          "pair_name_synonym": "NVIDIA"
+          "stock_symbol": "CSAI",
+          "pair_name_export": "Cloudastructure Inc",
+          "pair_name_export_trans": "Cloudastructure Inc",
+          "pair_change_percent": "1.96",
+          "pair_name_synonym": "Cloudastructure"
         }
       ]
     },
@@ -2644,194 +2632,26 @@
       {
         "article_type": "news",
         "body": "",
-        "created_by": 240569828,
-        "editors_pick": false,
-        "id": 5088650,
-        "important": true,
-        "link": "/news/pro/nvidias-huang-admitted-sex-with-more-foreign-women-nyt-432SI-5088650",
-        "metadata": {},
-        "newsType": "InvestingPro",
-        "published_at": "2026-12-16T00:35:01Z",
-        "source_external_link": "https://www.streetinsider.com/",
-        "source_id": 80,
-        "source_name": "Investing.com",
-        "source_image": "https://content-media.investing.com/news/providers/investing-new.png",
-        "title": "Nvidia\u2019s Huang Admitted Sex With More Foreign Women- NYT",
-        "updated_at": "2026-12-16T00:35:01Z",
-        "commentsCount": 0,
-        "category": "",
-        "categoryLink": "",
-        "pairs": [
-          {
-            "stock_symbol": "NVDA",
-            "pair_link": "/equities/nvidia-corp",
-            "pair_name": "NVIDIA Corporation",
-            "pair_name_synonym": "NVIDIA",
-            "pair_change_percent": "-3.56"
-          }
-        ],
-        "provider": "Investing.com",
-        "date": "2026-12-16 00:35:01",
-        "writerId": 0,
-        "front_writer_name": "",
-        "front_member_name": "",
-        "front_writer_link": "",
-        "writerName": "",
-        "writerLink": "",
-        "writerImage": "",
-        "userFirstName": "",
-        "userLastName": "",
-        "writerArticleCount": 0,
-        "company_name": "",
-        "company_name_prepared": "",
-        "company_href": "",
-        "company_url": "",
-        "user_type": "",
-        "authorLink": "",
-        "editorFirstName": "",
-        "editorLastName": "",
-        "editorLink": "",
-        "image_copyright": "&copy; Reuters",
-        "related_image_big": "https://content-media.investing.com/news/moved_LYNXNPEK1J0CD_L.jpg",
-        "images_serialized": "a:1:{i:0;a:2:{s:3:\"src\";s:66:\"https://content-media.investing.com/news/moved_LYNXNPEK1J0CD_L.jpg\";s:5:\"width\";i:200;}}",
-        "imageHref": "https://content-media.investing.com/news/moved_LYNXNPEK1J0CD_L.jpg",
-        "sponsored": false
-      },
-      {
-        "article_type": "news",
-        "body": "",
         "created_by": -1,
         "editors_pick": false,
-        "id": 5088649,
+        "id": 5090510,
         "important": true,
-        "link": "/news/insider-trading-news/liberty-77-capital-buys-flagstar-bank-shares-for-501-million-93CH-5088649",
+        "link": "/news/economic-indicators/crude-oil-inventories-drop-sharply-defying-forecasts-93CH-5090510",
         "metadata": {},
         "newsType": "Investing.com AI",
-        "published_at": "2026-12-16T00:31:25Z",
+        "published_at": "2026-12-16T15:32:11Z",
         "source_external_link": "",
         "source_id": 93,
         "source_name": "Investing.com",
         "source_image": "https://content-media.investing.com/news/providers/investing-new.png",
-        "title": "Liberty 77 Capital buys Flagstar Bank shares for $50.1 million",
-        "updated_at": "2026-12-16T00:31:25Z",
-        "commentsCount": 0,
-        "category": "",
-        "categoryLink": "",
-        "pairs": [
-          {
-            "stock_symbol": "FLG",
-            "pair_link": "/equities/new-york-community-bancorp",
-            "pair_name": "Flagstar Bank National Association",
-            "pair_name_synonym": "Flagstar Bank",
-            "pair_change_percent": "0.55"
-          }
-        ],
-        "provider": "Investing.com",
-        "date": "2026-12-16 00:31:25",
-        "writerId": 0,
-        "front_writer_name": "",
-        "front_member_name": "",
-        "front_writer_link": "",
-        "writerName": "",
-        "writerLink": "",
-        "writerImage": "",
-        "userFirstName": "",
-        "userLastName": "",
-        "writerArticleCount": 0,
-        "company_name": "",
-        "company_name_prepared": "",
-        "company_href": "",
-        "company_url": "",
-        "user_type": "",
-        "authorLink": "",
-        "editorFirstName": "",
-        "editorLastName": "",
-        "editorLink": "",
-        "image_copyright": "&copy; Reuters",
-        "related_image_big": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg",
-        "images_serialized": "a:1:{i:0;a:2:{s:3:\"src\";s:71:\"https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg\";s:5:\"width\";i:200;}}",
-        "imageHref": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg",
-        "sponsored": false
-      },
-      {
-        "article_type": "news",
-        "body": "",
-        "created_by": -1,
-        "editors_pick": false,
-        "id": 5088647,
-        "important": true,
-        "link": "/news/insider-trading-news/industrial-logistics-properties-trust-director-buys-887014-in-stock-93CH-5088647",
-        "metadata": {},
-        "newsType": "Investing.com AI",
-        "published_at": "2026-12-16T00:31:04Z",
-        "source_external_link": "",
-        "source_id": 93,
-        "source_name": "Investing.com",
-        "source_image": "https://content-media.investing.com/news/providers/investing-new.png",
-        "title": "Industrial Logistics Properties Trust director buys $887,014 in stock",
-        "updated_at": "2026-12-16T00:31:04Z",
-        "commentsCount": 0,
-        "category": "",
-        "categoryLink": "",
-        "pairs": [
-          {
-            "stock_symbol": "ILPT",
-            "pair_link": "/equities/industrial-logistics-properties",
-            "pair_name": "Industrial Logistics Properties Trust",
-            "pair_name_synonym": "Industrial Logistics Properties",
-            "pair_change_percent": "-3.42"
-          }
-        ],
-        "provider": "Investing.com",
-        "date": "2026-12-16 00:31:04",
-        "writerId": 0,
-        "front_writer_name": "",
-        "front_member_name": "",
-        "front_writer_link": "",
-        "writerName": "",
-        "writerLink": "",
-        "writerImage": "",
-        "userFirstName": "",
-        "userLastName": "",
-        "writerArticleCount": 0,
-        "company_name": "",
-        "company_name_prepared": "",
-        "company_href": "",
-        "company_url": "",
-        "user_type": "",
-        "authorLink": "",
-        "editorFirstName": "",
-        "editorLastName": "",
-        "editorLink": "",
-        "image_copyright": "&copy; Reuters",
-        "related_image_big": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
-        "images_serialized": "a:1:{i:0;a:2:{s:3:\"src\";s:71:\"https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg\";s:5:\"width\";i:200;}}",
-        "imageHref": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
-        "sponsored": false
-      },
-      {
-        "article_type": "news",
-        "body": "",
-        "created_by": -1,
-        "editors_pick": false,
-        "id": 5088635,
-        "important": true,
-        "link": "/news/stock-market-news/lis-technologies-prices-ipo-at-6-per-share-on-nasdaq-432SI-5088635",
-        "metadata": {},
-        "newsType": "AkapiAdmin",
-        "published_at": "2026-12-16T00:31:01Z",
-        "source_external_link": "https://www.streetinsider.com/",
-        "source_id": 80,
-        "source_name": "Investing.com",
-        "source_image": "https://content-media.investing.com/news/providers/investing-new.png",
-        "title": "LIS Technologies prices IPO at $6 per share on Nasdaq",
-        "updated_at": "2026-12-16T00:31:01Z",
+        "title": "Crude oil inventories drop sharply, defying forecasts",
+        "updated_at": "2026-12-16T15:32:11Z",
         "commentsCount": 0,
         "category": "",
         "categoryLink": "",
         "pairs": [],
         "provider": "Investing.com",
-        "date": "2026-12-16 00:31:01",
+        "date": "2026-12-16 15:32:11",
         "writerId": 0,
         "front_writer_name": "",
         "front_member_name": "",
@@ -2852,9 +2672,9 @@
         "editorLastName": "",
         "editorLink": "",
         "image_copyright": "&copy; Reuters.",
-        "related_image_big": "https://content-media.investing.com/news/LYNXMPEB59082_L.jpg",
-        "images_serialized": "a:1:{i:0;a:2:{s:3:\"src\";s:60:\"https://content-media.investing.com/news/LYNXMPEB59082_L.jpg\";s:5:\"width\";i:200;}}",
-        "imageHref": "https://content-media.investing.com/news/LYNXMPEB59082_L.jpg",
+        "related_image_big": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_L.jpg",
+        "images_serialized": "a:1:{i:0;a:2:{s:3:\"src\";s:60:\"https://content-media.investing.com/news/LYNXNPEC0Q1B5_L.jpg\";s:5:\"width\";i:200;}}",
+        "imageHref": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_L.jpg",
         "sponsored": false
       },
       {
@@ -2862,32 +2682,256 @@
         "body": "",
         "created_by": -1,
         "editors_pick": false,
-        "id": 5088624,
+        "id": 5090506,
         "important": true,
-        "link": "/news/insider-trading-news/biglari-holdings-ceo-purchases-nearly-4-million-in-company-stock-93CH-5088624",
+        "link": "/news/pro/cloudastructure-to-acquire-helium-portfolio-plans-name-change-432SI-5090506",
         "metadata": {},
-        "newsType": "Investing.com AI",
-        "published_at": "2026-12-16T00:15:46Z",
-        "source_external_link": "",
-        "source_id": 93,
+        "newsType": "InvestingPro",
+        "published_at": "2026-12-16T15:32:02Z",
+        "source_external_link": "https://www.streetinsider.com/",
+        "source_id": 80,
         "source_name": "Investing.com",
         "source_image": "https://content-media.investing.com/news/providers/investing-new.png",
-        "title": "Biglari Holdings CEO purchases nearly $4 million in company stock",
-        "updated_at": "2026-12-16T00:15:46Z",
+        "title": "Cloudastructure to acquire helium portfolio, plans name change",
+        "updated_at": "2026-12-16T15:32:02Z",
         "commentsCount": 0,
         "category": "",
         "categoryLink": "",
         "pairs": [
           {
-            "stock_symbol": "BH",
-            "pair_link": "/equities/biglari-holdings-inc",
-            "pair_name": "Biglari Holdings Inc Class B",
-            "pair_name_synonym": "Biglari Holdings B",
-            "pair_change_percent": "-4.47"
+            "stock_symbol": "CSAI",
+            "pair_link": "/equities/cloudastructure",
+            "pair_name": "Cloudastructure Inc",
+            "pair_name_synonym": "Cloudastructure",
+            "pair_change_percent": "1.96"
           }
         ],
         "provider": "Investing.com",
-        "date": "2026-12-16 00:15:46",
+        "date": "2026-12-16 15:32:02",
+        "writerId": 0,
+        "front_writer_name": "",
+        "front_member_name": "",
+        "front_writer_link": "",
+        "writerName": "",
+        "writerLink": "",
+        "writerImage": "",
+        "userFirstName": "",
+        "userLastName": "",
+        "writerArticleCount": 0,
+        "company_name": "",
+        "company_name_prepared": "",
+        "company_href": "",
+        "company_url": "",
+        "user_type": "",
+        "authorLink": "",
+        "editorFirstName": "",
+        "editorLastName": "",
+        "editorLink": "",
+        "image_copyright": "&copy; Investing.com",
+        "related_image_big": "https://content-media.investing.com/news/1200_6_800x533_L_1783516494.jpg",
+        "images_serialized": "a:1:{i:0;a:2:{s:3:\"src\";s:72:\"https://content-media.investing.com/news/1200_6_800x533_L_1783516494.jpg\";s:5:\"width\";i:200;}}",
+        "imageHref": "https://content-media.investing.com/news/1200_6_800x533_L_1783516494.jpg",
+        "sponsored": false
+      },
+      {
+        "article_type": "news",
+        "body": "",
+        "created_by": 235660125,
+        "editors_pick": false,
+        "id": 5090503,
+        "important": false,
+        "link": "/news/stock-market-news/exclusive-netlist-ceo-sees-broader-ai-memory-opportunities-after-licensing-deals-5090503",
+        "metadata": {},
+        "newsType": "AkapiAdmin",
+        "published_at": "2026-12-16T15:30:47Z",
+        "source_external_link": "",
+        "source_id": 10,
+        "source_name": "Investing.com",
+        "source_image": "https://content-media.investing.com/news/providers/investing-new.png",
+        "title": "Exclusive: Netlist CEO sees broader AI memory opportunities after licensing deals",
+        "updated_at": "2026-12-16T15:30:47Z",
+        "commentsCount": 0,
+        "category": "",
+        "categoryLink": "",
+        "pairs": [
+          {
+            "stock_symbol": "NLST",
+            "pair_link": "/equities/netlist",
+            "pair_name": "Netlist Inc",
+            "pair_name_synonym": "Netlist",
+            "pair_change_percent": "-3.47"
+          }
+        ],
+        "provider": "Investing.com",
+        "date": "2026-12-16 15:30:47",
+        "writerId": 0,
+        "front_writer_name": "",
+        "front_member_name": "",
+        "front_writer_link": "",
+        "writerName": "",
+        "writerLink": "",
+        "writerImage": "",
+        "userFirstName": "",
+        "userLastName": "",
+        "writerArticleCount": 0,
+        "company_name": "",
+        "company_name_prepared": "",
+        "company_href": "",
+        "company_url": "",
+        "user_type": "",
+        "authorLink": "",
+        "editorFirstName": "",
+        "editorLastName": "",
+        "editorLink": "",
+        "image_copyright": "&copy; Investing.com",
+        "related_image_big": "https://content-media.investing.com/news/Netlist_800x533_L_1797345083.jpg",
+        "images_serialized": "a:1:{i:0;a:2:{s:3:\"src\";s:73:\"https://content-media.investing.com/news/Netlist_800x533_L_1797345083.jpg\";s:5:\"width\";i:200;}}",
+        "imageHref": "https://content-media.investing.com/news/Netlist_800x533_L_1797345083.jpg",
+        "sponsored": false
+      },
+      {
+        "article_type": "news",
+        "body": "",
+        "created_by": 235693262,
+        "editors_pick": false,
+        "id": 5090496,
+        "important": true,
+        "link": "/news/pro/tesla-seeks-driverless-vehicle-testing-permit-in-california--bloomberg-432SI-5090496",
+        "metadata": {},
+        "newsType": "InvestingPro",
+        "published_at": "2026-12-16T15:31:02Z",
+        "source_external_link": "https://www.streetinsider.com/",
+        "source_id": 80,
+        "source_name": "Investing.com",
+        "source_image": "https://content-media.investing.com/news/providers/investing-new.png",
+        "title": "Tesla Seeks Driverless Vehicle Testing Permit In California - Bloomberg",
+        "updated_at": "2026-12-16T15:31:02Z",
+        "commentsCount": 0,
+        "category": "",
+        "categoryLink": "",
+        "pairs": [
+          {
+            "stock_symbol": "TSLA",
+            "pair_link": "/equities/tesla-motors",
+            "pair_name": "Tesla Inc",
+            "pair_name_synonym": "Tesla",
+            "pair_change_percent": "-0.57"
+          }
+        ],
+        "provider": "Investing.com",
+        "date": "2026-12-16 15:31:02",
+        "writerId": 0,
+        "front_writer_name": "",
+        "front_member_name": "",
+        "front_writer_link": "",
+        "writerName": "",
+        "writerLink": "",
+        "writerImage": "",
+        "userFirstName": "",
+        "userLastName": "",
+        "writerArticleCount": 0,
+        "company_name": "",
+        "company_name_prepared": "",
+        "company_href": "",
+        "company_url": "",
+        "user_type": "",
+        "authorLink": "",
+        "editorFirstName": "",
+        "editorLastName": "",
+        "editorLink": "",
+        "image_copyright": "&copy; Reuters.",
+        "related_image_big": "https://content-media.investing.com/news/LYNXNPEE8G0G4_L.jpg",
+        "images_serialized": "a:1:{i:0;a:2:{s:3:\"src\";s:60:\"https://content-media.investing.com/news/LYNXNPEE8G0G4_L.jpg\";s:5:\"width\";i:200;}}",
+        "imageHref": "https://content-media.investing.com/news/LYNXNPEE8G0G4_L.jpg",
+        "sponsored": false
+      },
+      {
+        "article_type": "news",
+        "body": "",
+        "created_by": 235832189,
+        "editors_pick": false,
+        "id": 5088259,
+        "important": true,
+        "link": "/news/pro/bmo-capital-initiates-coverage-of-mondelez-international-at-outperform-with-a-price-target-of-7500-5088259",
+        "metadata": {},
+        "newsType": "InvestingPro",
+        "published_at": "2026-12-15T21:11:55Z",
+        "source_external_link": "",
+        "source_id": 68,
+        "source_name": "Investing.com",
+        "source_image": "https://content-media.investing.com/news/providers/investing-new.png",
+        "title": "Mondelez International Inc receives Investment Bank Analyst Rating Update",
+        "updated_at": "2026-12-16T15:29:02Z",
+        "commentsCount": 0,
+        "category": "",
+        "categoryLink": "",
+        "pairs": [
+          {
+            "stock_symbol": "MDLZ",
+            "pair_link": "/equities/mondelez-international-inc",
+            "pair_name": "Mondelez International Inc",
+            "pair_name_synonym": "Mondelez International",
+            "pair_change_percent": "-0.47"
+          }
+        ],
+        "provider": "Investing.com",
+        "date": "2026-12-16 15:29:02",
+        "writerId": 0,
+        "front_writer_name": "",
+        "front_member_name": "",
+        "front_writer_link": "",
+        "writerName": "",
+        "writerLink": "",
+        "writerImage": "",
+        "userFirstName": "",
+        "userLastName": "",
+        "writerArticleCount": 0,
+        "company_name": "",
+        "company_name_prepared": "",
+        "company_href": "",
+        "company_url": "",
+        "user_type": "",
+        "authorLink": "",
+        "editorFirstName": "",
+        "editorLastName": "",
+        "editorLink": "",
+        "image_copyright": "&copy; Investing.com",
+        "related_image_big": "https://content-media.investing.com/news/1200_1_800x533_L_1783516233.jpg",
+        "images_serialized": "a:1:{i:0;a:2:{s:3:\"src\";s:72:\"https://content-media.investing.com/news/1200_1_800x533_L_1783516233.jpg\";s:5:\"width\";i:200;}}",
+        "imageHref": "https://content-media.investing.com/news/1200_1_800x533_L_1783516233.jpg",
+        "sponsored": false
+      },
+      {
+        "article_type": "news",
+        "body": "",
+        "created_by": -1,
+        "editors_pick": false,
+        "id": 5090486,
+        "important": true,
+        "link": "/news/company-news/first-solar-stock-hits-52week-low-at-13644-93CH-5090486",
+        "metadata": {},
+        "newsType": "Investing.com AI",
+        "published_at": "2026-12-16T15:25:13Z",
+        "source_external_link": "",
+        "source_id": 93,
+        "source_name": "Investing.com",
+        "source_image": "https://content-media.investing.com/news/providers/investing-new.png",
+        "title": "First Solar stock hits 52-week low at $136.44",
+        "updated_at": "2026-12-16T15:25:13Z",
+        "commentsCount": 0,
+        "category": "",
+        "categoryLink": "",
+        "pairs": [
+          {
+            "stock_symbol": "FSLR",
+            "pair_link": "/equities/first-solar-inc",
+            "pair_name": "First Solar Inc",
+            "pair_name_synonym": "First Solar",
+            "pair_change_percent": "-1.48"
+          }
+        ],
+        "provider": "Investing.com",
+        "date": "2026-12-16 15:25:13",
         "writerId": 0,
         "front_writer_name": "",
         "front_member_name": "",
@@ -2908,49 +2952,42 @@
         "editorLastName": "",
         "editorLink": "",
         "image_copyright": "&copy; Reuters",
-        "related_image_big": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
-        "images_serialized": "a:1:{i:0;a:2:{s:3:\"src\";s:71:\"https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg\";s:5:\"width\";i:200;}}",
-        "imageHref": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg",
+        "related_image_big": "https://content-media.investing.com/news/LYNXMPEM5H1MW_1200_L.jpg",
+        "images_serialized": "a:1:{i:0;a:2:{s:3:\"src\";s:65:\"https://content-media.investing.com/news/LYNXMPEM5H1MW_1200_L.jpg\";s:5:\"width\";i:200;}}",
+        "imageHref": "https://content-media.investing.com/news/LYNXMPEM5H1MW_1200_L.jpg",
         "sponsored": false
       },
       {
         "article_type": "news",
         "body": "",
-        "created_by": 240569828,
+        "created_by": 235832189,
         "editors_pick": false,
-        "id": 5088616,
-        "important": false,
-        "link": "/news/economic-indicators/japan-trade-balance-shrinks-more-than-expected-in-nov-as-export-growth-slows-5088616",
+        "id": 5088260,
+        "important": true,
+        "link": "/news/pro/bmo-capital-initiates-coverage-of-bellring-at-underperform-with-a-price-target-of-1000-5088260",
         "metadata": {},
-        "newsType": "AkapiAdmin",
-        "published_at": "2026-12-16T00:11:59Z",
+        "newsType": "InvestingPro",
+        "published_at": "2026-12-15T21:11:55Z",
         "source_external_link": "",
-        "source_id": 10,
+        "source_id": 68,
         "source_name": "Investing.com",
         "source_image": "https://content-media.investing.com/news/providers/investing-new.png",
-        "title": "Japan trade balance shrinks more than expected in Nov as export growth slows",
-        "updated_at": "2026-12-16T00:11:59Z",
+        "title": "Bellring Brands LLC receives Investment Bank Analyst Rating Update",
+        "updated_at": "2026-12-16T15:23:02Z",
         "commentsCount": 0,
         "category": "",
         "categoryLink": "",
         "pairs": [
           {
-            "stock_symbol": "",
-            "pair_link": "/currencies/usd-jpy",
-            "pair_name": "US Dollar Japanese Yen",
-            "pair_name_synonym": "USD/JPY",
-            "pair_change_percent": "-0.01"
-          },
-          {
-            "stock_symbol": "JP225",
-            "pair_link": "/indices/japan-ni225",
-            "pair_name": "Nikkei 225",
-            "pair_name_synonym": "Nikkei 225",
-            "pair_change_percent": "-1.81"
+            "stock_symbol": "BRBR",
+            "pair_link": "/equities/bellring-brands-llc",
+            "pair_name": "Bellring Brands LLC",
+            "pair_name_synonym": "Bellring",
+            "pair_change_percent": "-2.13"
           }
         ],
         "provider": "Investing.com",
-        "date": "2026-12-16 00:11:59",
+        "date": "2026-12-16 15:23:02",
         "writerId": 0,
         "front_writer_name": "",
         "front_member_name": "",
@@ -2970,43 +3007,43 @@
         "editorFirstName": "",
         "editorLastName": "",
         "editorLink": "",
-        "image_copyright": "&copy; Reuters.",
-        "related_image_big": "https://content-media.investing.com/news/LYNXMPEA770FK_L.jpg",
-        "images_serialized": "a:1:{i:0;a:2:{s:3:\"src\";s:60:\"https://content-media.investing.com/news/LYNXMPEA770FK_L.jpg\";s:5:\"width\";i:200;}}",
-        "imageHref": "https://content-media.investing.com/news/LYNXMPEA770FK_L.jpg",
+        "image_copyright": "&copy; Investing.com",
+        "related_image_big": "https://content-media.investing.com/news/1200_1_800x533_L_1783516233.jpg",
+        "images_serialized": "a:1:{i:0;a:2:{s:3:\"src\";s:72:\"https://content-media.investing.com/news/1200_1_800x533_L_1783516233.jpg\";s:5:\"width\";i:200;}}",
+        "imageHref": "https://content-media.investing.com/news/1200_1_800x533_L_1783516233.jpg",
         "sponsored": false
       },
       {
         "article_type": "news",
         "body": "",
-        "created_by": -1,
+        "created_by": 235832189,
         "editors_pick": false,
-        "id": 5088598,
+        "id": 5088261,
         "important": true,
-        "link": "/news/assorted/ge-vernova-doubles-dividend-and-names-ceo-as-board-chair-432SI-5088598",
+        "link": "/news/pro/bmo-capital-initiates-coverage-of-freshpet-inc-at-outperform-with-a-price-target-of-8000-5088261",
         "metadata": {},
-        "newsType": "AkapiAdmin",
-        "published_at": "2026-12-15T23:57:02Z",
-        "source_external_link": "https://www.streetinsider.com/",
-        "source_id": 80,
+        "newsType": "InvestingPro",
+        "published_at": "2026-12-15T21:11:55Z",
+        "source_external_link": "",
+        "source_id": 68,
         "source_name": "Investing.com",
         "source_image": "https://content-media.investing.com/news/providers/investing-new.png",
-        "title": "GE Vernova doubles dividend and names CEO as board chair",
-        "updated_at": "2026-12-15T23:57:02Z",
+        "title": "Freshpet Inc receives Investment Bank Analyst Rating Update",
+        "updated_at": "2026-12-16T15:23:02Z",
         "commentsCount": 0,
         "category": "",
         "categoryLink": "",
         "pairs": [
           {
-            "stock_symbol": "GEV",
-            "pair_link": "/equities/ge-vernova-llc",
-            "pair_name": "GE Vernova LLC",
-            "pair_name_synonym": "GE Vernova LLC",
-            "pair_change_percent": "0.37"
+            "stock_symbol": "FRPT",
+            "pair_link": "/equities/freshpet-inc",
+            "pair_name": "Freshpet Inc",
+            "pair_name_synonym": "Freshpet Inc",
+            "pair_change_percent": "0.65"
           }
         ],
         "provider": "Investing.com",
-        "date": "2026-12-15 23:57:02",
+        "date": "2026-12-16 15:23:02",
         "writerId": 0,
         "front_writer_name": "",
         "front_member_name": "",
@@ -3035,34 +3072,34 @@
       {
         "article_type": "news",
         "body": "",
-        "created_by": 264090824,
+        "created_by": 235832189,
         "editors_pick": false,
-        "id": 5088596,
-        "important": false,
-        "link": "/news/stock-market-news/westpac-flags-higher-credit-impairment-charges-in-2027-shares-fall-5088596",
+        "id": 5088264,
+        "important": true,
+        "link": "/news/pro/bmo-capital-initiates-coverage-of-simply-good-foods-at-underperform-with-a-price-target-of-800-5088264",
         "metadata": {},
-        "newsType": "AkapiAdmin",
-        "published_at": "2026-12-15T23:48:07Z",
+        "newsType": "InvestingPro",
+        "published_at": "2026-12-15T21:11:55Z",
         "source_external_link": "",
-        "source_id": 10,
+        "source_id": 68,
         "source_name": "Investing.com",
         "source_image": "https://content-media.investing.com/news/providers/investing-new.png",
-        "title": "Westpac flags higher credit impairment charges in 2027; shares fall",
-        "updated_at": "2026-12-15T23:48:07Z",
+        "title": "Simplicity receives Investment Bank Analyst Rating Update",
+        "updated_at": "2026-12-16T15:23:02Z",
         "commentsCount": 0,
         "category": "",
         "categoryLink": "",
         "pairs": [
           {
-            "stock_symbol": "WBC",
-            "pair_link": "/equities/westpac-banking-corporation",
-            "pair_name": "Westpac Banking Corp",
-            "pair_name_synonym": "Westpac Banking",
-            "pair_change_percent": "-2.74"
+            "stock_symbol": "SMPL",
+            "pair_link": "/equities/simplicity",
+            "pair_name": "Simply Good Foods Co",
+            "pair_name_synonym": "Simply Good Foods",
+            "pair_change_percent": "-3.55"
           }
         ],
         "provider": "Investing.com",
-        "date": "2026-12-15 23:48:07",
+        "date": "2026-12-16 15:23:02",
         "writerId": 0,
         "front_writer_name": "",
         "front_member_name": "",
@@ -3082,10 +3119,10 @@
         "editorFirstName": "",
         "editorLastName": "",
         "editorLink": "",
-        "image_copyright": "&copy; Reuters",
-        "related_image_big": "https://content-media.investing.com/news/WestpacBank_800x533_L_1634733841.jpg",
-        "images_serialized": "a:1:{i:0;a:2:{s:3:\"src\";s:77:\"https://content-media.investing.com/news/WestpacBank_800x533_L_1634733841.jpg\";s:5:\"width\";i:200;}}",
-        "imageHref": "https://content-media.investing.com/news/WestpacBank_800x533_L_1634733841.jpg",
+        "image_copyright": "&copy; Investing.com",
+        "related_image_big": "https://content-media.investing.com/news/1200_1_800x533_L_1783516233.jpg",
+        "images_serialized": "a:1:{i:0;a:2:{s:3:\"src\";s:72:\"https://content-media.investing.com/news/1200_1_800x533_L_1783516233.jpg\";s:5:\"width\";i:200;}}",
+        "imageHref": "https://content-media.investing.com/news/1200_1_800x533_L_1783516233.jpg",
         "sponsored": false
       },
       {
@@ -3093,88 +3130,32 @@
         "body": "",
         "created_by": 266175113,
         "editors_pick": false,
-        "id": 5088535,
+        "id": 5090477,
         "important": false,
-        "link": "/news/stock-market-news/unitedhealth-sets-2027-earnings-floor-above-consensus-revenue-view-trails-street-5088535",
+        "link": "/news/stock-market-news/sealsq-stock-drops-25-after-150m-share-offering-at-300-5090477",
         "metadata": {},
         "newsType": "AkapiAdmin",
-        "published_at": "2026-12-15T22:56:18Z",
+        "published_at": "2026-12-16T15:21:31Z",
         "source_external_link": "",
         "source_id": 10,
         "source_name": "Investing.com",
         "source_image": "https://content-media.investing.com/news/providers/investing-new.png",
-        "title": "UnitedHealth sets 2027 earnings floor above consensus, revenue view trails Street",
-        "updated_at": "2026-12-15T22:56:18Z",
-        "commentsCount": 1,
-        "category": "",
-        "categoryLink": "",
-        "pairs": [
-          {
-            "stock_symbol": "UNH",
-            "pair_link": "/equities/united-health-group",
-            "pair_name": "Unitedhealth Group",
-            "pair_name_synonym": "UnitedHealth",
-            "pair_change_percent": "-0.61"
-          }
-        ],
-        "provider": "Investing.com",
-        "date": "2026-12-15 22:56:18",
-        "writerId": 0,
-        "front_writer_name": "",
-        "front_member_name": "",
-        "front_writer_link": "",
-        "writerName": "",
-        "writerLink": "",
-        "writerImage": "",
-        "userFirstName": "",
-        "userLastName": "",
-        "writerArticleCount": 0,
-        "company_name": "",
-        "company_name_prepared": "",
-        "company_href": "",
-        "company_url": "",
-        "user_type": "",
-        "authorLink": "",
-        "editorFirstName": "",
-        "editorLastName": "",
-        "editorLink": "",
-        "image_copyright": "&copy; Reuters",
-        "related_image_big": "https://content-media.investing.com/news/moved_LYNXMPEL3S13C_L.jpg",
-        "images_serialized": "a:1:{i:0;a:2:{s:3:\"src\";s:66:\"https://content-media.investing.com/news/moved_LYNXMPEL3S13C_L.jpg\";s:5:\"width\";i:200;}}",
-        "imageHref": "https://content-media.investing.com/news/moved_LYNXMPEL3S13C_L.jpg",
-        "sponsored": false
-      },
-      {
-        "article_type": "news",
-        "body": "",
-        "created_by": -1,
-        "editors_pick": false,
-        "id": 5088507,
-        "important": true,
-        "link": "/news/pro/couchetard-closes-acquisition-of-irving-oil-fuel-assets-in-quebec-and-ontario-432SI-5088507",
-        "metadata": {},
-        "newsType": "InvestingPro",
-        "published_at": "2026-12-15T22:32:01Z",
-        "source_external_link": "https://www.streetinsider.com/",
-        "source_id": 80,
-        "source_name": "Investing.com",
-        "source_image": "https://content-media.investing.com/news/providers/investing-new.png",
-        "title": "Couche-Tard closes acquisition of Irving Oil fuel assets in Quebec and Ontario",
-        "updated_at": "2026-12-15T22:32:01Z",
+        "title": "SEALSQ stock drops 25% after $150M share offering at $3.00",
+        "updated_at": "2026-12-16T15:21:31Z",
         "commentsCount": 0,
         "category": "",
         "categoryLink": "",
         "pairs": [
           {
-            "stock_symbol": "ATD",
-            "pair_link": "/equities/alimentation-couche-tard-inc",
-            "pair_name": "Alimentation Couche Tard Inc",
-            "pair_name_synonym": "Alimentation Couche Tard",
-            "pair_change_percent": "-0.45"
+            "stock_symbol": "LAES",
+            "pair_link": "/equities/sealsq",
+            "pair_name": "Sealsq Corp",
+            "pair_name_synonym": "Sealsq",
+            "pair_change_percent": "-24.72"
           }
         ],
         "provider": "Investing.com",
-        "date": "2026-12-15 22:32:01",
+        "date": "2026-12-16 15:21:31",
         "writerId": 0,
         "front_writer_name": "",
         "front_member_name": "",
@@ -3195,9 +3176,9 @@
         "editorLastName": "",
         "editorLink": "",
         "image_copyright": "&copy; Reuters",
-        "related_image_big": "https://content-media.investing.com/news/LYNXMPEM4S11N_1200_L.jpg",
-        "images_serialized": "a:1:{i:0;a:2:{s:3:\"src\";s:65:\"https://content-media.investing.com/news/LYNXMPEM4S11N_1200_L.jpg\";s:5:\"width\";i:200;}}",
-        "imageHref": "https://content-media.investing.com/news/LYNXMPEM4S11N_1200_L.jpg",
+        "related_image_big": "https://content-media.investing.com/news/moved_LYNXNPEMBE13S_L.jpg",
+        "images_serialized": "a:1:{i:0;a:2:{s:3:\"src\";s:66:\"https://content-media.investing.com/news/moved_LYNXNPEMBE13S_L.jpg\";s:5:\"width\";i:200;}}",
+        "imageHref": "https://content-media.investing.com/news/moved_LYNXNPEMBE13S_L.jpg",
         "sponsored": false
       }
     ],
@@ -3207,7 +3188,7 @@
     "_page": 1,
     "_pagesNumber": 0,
     "nextBreakingNewsHeadlinesPageCursor": "",
-    "latestBreakingNewsDatetime": "2026-12-15T22:32:01Z",
+    "latestBreakingNewsDatetime": "2026-12-16T15:21:31Z",
     "_economicEventUnifiedArticles": [],
     "_currenciesUnifiedArticles": [],
     "_featuredSponsored": {
@@ -3558,7 +3539,7 @@
           "market_code": "IT"
         },
         "last_rebalance": "2026-12-01T00:00:00Z",
-        "last_update": "2026-12-14",
+        "last_update": "2026-12-15",
         "launch_date": "2024-12-15",
         "market_code": "IT",
         "max_holdings": 20,
@@ -3624,22 +3605,22 @@
         "parentName": "Leejam Sports Company SJSC"
       },
       "price": {
-        "last": 76,
-        "lastClose": 76,
-        "open": 76.4,
-        "changePcr": -0.72,
-        "change": -0.55,
+        "last": 76.8,
+        "lastClose": 76.8,
+        "open": 76.7,
+        "changePcr": 1.05,
+        "change": 0.8,
         "showExtendedHours": "None",
-        "high": 77.15,
-        "low": 75.8,
+        "high": 76.8,
+        "low": 75.25,
         "currency": "SAR",
         "isDelayed": true,
-        "lastUpdateTime": "1797336959000",
-        "fiftyTwoWeekHigh": 114,
+        "lastUpdateTime": "1797423359000",
+        "fiftyTwoWeekHigh": 110.6,
         "fiftyTwoWeekLow": 69.65,
         "lastDecimalPrecision": 2,
         "changeDecimalPrecision": 2,
-        "volume": 23587,
+        "volume": 45885,
         "long_name": "Leejam Sports Company SJSC",
         "decimal_places": 2
       },
@@ -3652,18 +3633,18 @@
         "exchangeFullName": "Saudi Arabia Stock Exchange"
       },
       "fundamental": {
-        "marketCapRaw": 3969574316
+        "marketCapRaw": 3951293382
       },
       "technical": {
         "isEod": false
       },
       "volume": {
-        "average": 102109,
-        "_turnover": 23587
+        "average": 102354,
+        "_turnover": 45885
       },
       "bidding": {
-        "bid": 76,
-        "ask": 76.2
+        "bid": 75.65,
+        "ask": 76.8
       },
       "relatives": {
         "relatives": []
@@ -3698,18 +3679,18 @@
     "currentContentView": "",
     "priceChanges": {
       "pct_15min": null,
-      "pct_1d": -0.72,
+      "pct_1d": 1.05,
       "pct_1h": null,
-      "pct_1m": -6.4615,
-      "pct_1w": -4.0404,
-      "pct_1y": -33.1574,
+      "pct_1m": -5.9976,
+      "pct_1w": -1.4121,
+      "pct_1y": -30.1818,
       "pct_30min": null,
-      "pct_3m": -4.2821,
-      "pct_3y": -59.1837,
-      "pct_5y": -32.6241,
-      "pct_6m": -7.43,
-      "pct_all_time": 40.7407,
-      "pct_ytd": -23.6181,
+      "pct_3m": -2.969,
+      "pct_3y": -58.754,
+      "pct_5y": -33.3333,
+      "pct_6m": -6.2843,
+      "pct_all_time": 42.2222,
+      "pct_ytd": -22.8141,
       "pip_15min": null,
       "pip_1d": null,
       "pip_1h": null,
@@ -3717,11 +3698,11 @@
       "pip_1w": null,
       "pip_3y": null,
       "pip_ytd": null,
-      "updated_at": "2026-12-15T14:48:16.133Z"
+      "updated_at": "2026-12-16T14:48:14.75Z"
     },
     "keyMetrics": {
       "instrument_type": "Equities",
-      "market_cap": 3969574316
+      "market_cap": 3951293382
     },
     "currencyId": 26,
     "onlyDailyUpdates": false
@@ -3733,9 +3714,9 @@
         {
           "_collection": [
             {
-              "Last": 47621.5,
-              "Chg": "-92.3",
-              "ChgPct": "-0.19",
+              "Last": 47677.8,
+              "Chg": "-36",
+              "ChgPct": "-0.08",
               "IsOpen": "1",
               "Name": "USA 30",
               "pair": 1175152,
@@ -3761,9 +3742,9 @@
               "volume": "0"
             },
             {
-              "Last": 6879.8,
-              "Chg": "-13.7",
-              "ChgPct": "-0.2",
+              "Last": 6914.9,
+              "Chg": "21.4",
+              "ChgPct": "0.31",
               "IsOpen": "1",
               "Name": "USA 500",
               "pair": 1175153,
@@ -3797,9 +3778,9 @@
               "volume": "0"
             },
             {
-              "Last": 25635,
-              "Chg": "-93.5",
-              "ChgPct": "-0.36",
+              "Last": 25996.3,
+              "Chg": "267.8",
+              "ChgPct": "1.04",
               "IsOpen": "1",
               "Name": "US Tech 100",
               "pair": 1175151,
@@ -3833,10 +3814,10 @@
               "volume": "0"
             },
             {
-              "Last": 47713.51,
-              "Chg": "-786.04",
-              "ChgPct": "-1.62",
-              "IsOpen": "0",
+              "Last": 47677.57,
+              "Chg": "-35.94",
+              "ChgPct": "-0.08",
+              "IsOpen": "1",
               "Name": "Dow Jones",
               "pair": 169,
               "symbol": "DJI",
@@ -3856,7 +3837,7 @@
                   "change": 0,
                   "change_percent": 0,
                   "last_step_direction": "None",
-                  "price": 48499.55,
+                  "price": 47713.51,
                   "volume": 0
                 }
               },
@@ -3865,13 +3846,13 @@
               "flag_hover_title": "United States",
               "last_pair_decimal": "2",
               "ticker": "",
-              "volume": "646735555"
+              "volume": "165538342"
             },
             {
-              "Last": 6893.46,
-              "Chg": "-91.12",
-              "ChgPct": "-1.3",
-              "IsOpen": "0",
+              "Last": 6914.89,
+              "Chg": "21.37",
+              "ChgPct": "0.31",
+              "IsOpen": "1",
               "Name": "S&P 500",
               "pair": 166,
               "symbol": "US500",
@@ -3899,7 +3880,7 @@
                   "change": 0,
                   "change_percent": 0,
                   "last_step_direction": "None",
-                  "price": 6984.58,
+                  "price": 6893.46,
                   "volume": 0
                 }
               },
@@ -3911,10 +3892,10 @@
               "volume": "0"
             },
             {
-              "Last": 25.4,
-              "Chg": "0.79",
-              "ChgPct": "3.21",
-              "IsOpen": "0",
+              "Last": 24.85,
+              "Chg": "-0.55",
+              "ChgPct": "-2.17",
+              "IsOpen": "1",
               "Name": "S&P 500 VIX",
               "pair": 44336,
               "symbol": "VIX",
@@ -3939,32 +3920,39 @@
               "volume": "0"
             },
             {
-              "Last": 105.49,
-              "Chg": "-0.1",
-              "ChgPct": "-0.09",
+              "Last": 106.41,
+              "Chg": "0.6",
+              "ChgPct": "0.57",
               "IsOpen": "1",
-              "Name": "Dollar Index",
-              "pair": 8827,
-              "symbol": "DX",
-              "url": "/currencies/us-dollar-index",
-              "chart_link": "/currencies/us-dollar-index-chart",
-              "name": "US Dollar Index Futures",
+              "Name": "US Dollar Index",
+              "pair": 942611,
+              "symbol": "DXY",
+              "url": "/indices/usdollar",
+              "chart_link": "/indices/usdollar-chart",
+              "name": "US Dollar Index",
               "derived": true,
-              "is_future": true,
+              "is_future": false,
               "change_percentage_decimal_precision": "2",
-              "change_decimal_precision": "3",
-              "shortname_translated": "Dollar Index",
-              "exchange_id": "1004",
-              "pair_type": "futureCash",
+              "change_decimal_precision": "2",
+              "shortname_translated": "US Dollar Index",
+              "exchange_id": "152",
+              "pair_type": "indice",
               "extended_session": {
-                "extended_period_type": "None"
+                "extended_period_type": "None",
+                "premarket": {
+                  "change": 0,
+                  "change_percent": 0,
+                  "last_step_direction": "None",
+                  "price": 108.49,
+                  "volume": 0
+                }
               },
               "avg_volume": "0",
-              "exchange_symbol": "ICE",
+              "exchange_symbol": "US Indexes",
               "flag_hover_title": "United States",
-              "last_pair_decimal": "3",
+              "last_pair_decimal": "2",
               "ticker": "",
-              "volume": "14950"
+              "volume": "0"
             }
           ]
         }
@@ -3974,9 +3962,9 @@
         {
           "_collection": [
             {
-              "Last": 75.53,
-              "Chg": "-0.16",
-              "ChgPct": "-0.21",
+              "Last": 77.4,
+              "Chg": "1.71",
+              "ChgPct": "2.26",
               "IsOpen": "1",
               "Name": "Crude Oil WTI",
               "pair": 8849,
@@ -4007,13 +3995,13 @@
               "flag_hover_title": "United States",
               "last_pair_decimal": "2",
               "ticker": "",
-              "volume": "152543"
+              "volume": "66470"
             },
             {
-              "Last": 83.36,
-              "Chg": "-1.42",
-              "ChgPct": "-1.67",
-              "IsOpen": "0",
+              "Last": 85.45,
+              "Chg": "2.28",
+              "ChgPct": "2.74",
+              "IsOpen": "1",
               "Name": "Brent Oil",
               "pair": 8833,
               "symbol": "LCO",
@@ -4046,9 +4034,9 @@
               "volume": "249008"
             },
             {
-              "Last": 3.867,
-              "Chg": "-0.013",
-              "ChgPct": "-0.34",
+              "Last": 3.928,
+              "Chg": "0.076",
+              "ChgPct": "1.97",
               "IsOpen": "1",
               "Name": "Natural Gas",
               "pair": 8862,
@@ -4079,12 +4067,12 @@
               "flag_hover_title": "United States",
               "last_pair_decimal": "3",
               "ticker": "",
-              "volume": "147290"
+              "volume": "70052"
             },
             {
-              "Last": 3717.45,
-              "Chg": "-20.65",
-              "ChgPct": "-0.55",
+              "Last": 3652.1,
+              "Chg": "-86",
+              "ChgPct": "-2.3",
               "IsOpen": "1",
               "Name": "Gold",
               "pair": 8830,
@@ -4107,12 +4095,12 @@
               "flag_hover_title": "",
               "last_pair_decimal": "2",
               "ticker": "",
-              "volume": "97419"
+              "volume": "80425"
             },
             {
-              "Last": 42.775,
-              "Chg": "-0.559",
-              "ChgPct": "-1.29",
+              "Last": 42.018,
+              "Chg": "-1.317",
+              "ChgPct": "-3.04",
               "IsOpen": "1",
               "Name": "Silver",
               "pair": 8836,
@@ -4135,12 +4123,12 @@
               "flag_hover_title": "",
               "last_pair_decimal": "3",
               "ticker": "",
-              "volume": "40953"
+              "volume": "22928"
             },
             {
-              "Last": 5.303,
-              "Chg": "-0.0095",
-              "ChgPct": "-0.18",
+              "Last": 5.3083,
+              "Chg": "-0.0072",
+              "ChgPct": "-0.14",
               "IsOpen": "1",
               "Name": "Copper",
               "pair": 8831,
@@ -4171,13 +4159,13 @@
               "flag_hover_title": "United States",
               "last_pair_decimal": "4",
               "ticker": "",
-              "volume": "49055"
+              "volume": "26961"
             },
             {
-              "Last": 1241,
-              "Chg": "-1.5",
-              "ChgPct": "-0.12",
-              "IsOpen": "0",
+              "Last": 1250.25,
+              "Chg": "10.25",
+              "ChgPct": "0.83",
+              "IsOpen": "1",
               "Name": "US Soybeans",
               "pair": 8916,
               "symbol": "ZS",
@@ -4199,7 +4187,7 @@
               "flag_hover_title": "United States",
               "last_pair_decimal": "2",
               "ticker": "",
-              "volume": "137880"
+              "volume": "49018"
             }
           ]
         }
@@ -4209,9 +4197,9 @@
         {
           "_collection": [
             {
-              "Last": 4.818,
-              "Chg": "-0.017",
-              "ChgPct": "-0.35",
+              "Last": 4.87,
+              "Chg": "0.035",
+              "ChgPct": "0.72",
               "IsOpen": "1",
               "Name": "U.S. 10Y",
               "pair": 23705,
@@ -4232,7 +4220,7 @@
                   "change": 0,
                   "change_percent": 0,
                   "last_step_direction": "None",
-                  "price": 4.856,
+                  "price": 4.831,
                   "volume": 0
                 }
               },
@@ -4244,9 +4232,9 @@
               "volume": "0"
             },
             {
-              "Last": 5.224,
-              "Chg": "-0.019",
-              "ChgPct": "-0.36",
+              "Last": 5.291,
+              "Chg": "0.048",
+              "ChgPct": "0.92",
               "IsOpen": "1",
               "Name": "U.S. 30Y",
               "pair": 23706,
@@ -4267,7 +4255,7 @@
                   "change": 0,
                   "change_percent": 0,
                   "last_step_direction": "None",
-                  "price": 5.243,
+                  "price": 5.235,
                   "volume": 0
                 }
               },
@@ -4279,9 +4267,9 @@
               "volume": "0"
             },
             {
-              "Last": 4.658,
-              "Chg": "-0.015",
-              "ChgPct": "-0.32",
+              "Last": 4.687,
+              "Chg": "0.014",
+              "ChgPct": "0.3",
               "IsOpen": "1",
               "Name": "U.S. 5Y",
               "pair": 23703,
@@ -4302,7 +4290,7 @@
                   "change": 0,
                   "change_percent": 0,
                   "last_step_direction": "None",
-                  "price": 4.696,
+                  "price": 4.673,
                   "volume": 0
                 }
               },
@@ -4314,9 +4302,9 @@
               "volume": "0"
             },
             {
-              "Last": 4.4,
-              "Chg": "0.013",
-              "ChgPct": "0.3",
+              "Last": 4.392,
+              "Chg": "0.005",
+              "ChgPct": "0.11",
               "IsOpen": "1",
               "Name": "U.S. 3M",
               "pair": 23698,
@@ -4337,7 +4325,7 @@
                   "change": 0,
                   "change_percent": 0,
                   "last_step_direction": "None",
-                  "price": 4.411,
+                  "price": 4.41,
                   "volume": 0
                 }
               },
@@ -4349,9 +4337,9 @@
               "volume": "0"
             },
             {
-              "Last": 107.17,
-              "Chg": "0.09",
-              "ChgPct": "0.09",
+              "Last": 106.89,
+              "Chg": "-0.19",
+              "ChgPct": "-0.18",
               "IsOpen": "1",
               "Name": "US 10Y T-Note",
               "pair": 8880,
@@ -4374,13 +4362,13 @@
               "flag_hover_title": "United States",
               "last_pair_decimal": "2",
               "ticker": "",
-              "volume": "1840233"
+              "volume": "889218"
             },
             {
-              "Last": 124.83,
-              "Chg": "0.11",
-              "ChgPct": "0.09",
-              "IsOpen": "0",
+              "Last": 124.79,
+              "Chg": "0",
+              "ChgPct": "0",
+              "IsOpen": "1",
               "Name": "Euro Bund",
               "pair": 8895,
               "symbol": "FGBL",
@@ -4402,13 +4390,13 @@
               "flag_hover_title": "Germany",
               "last_pair_decimal": "2",
               "ticker": "",
-              "volume": "1155"
+              "volume": "725500"
             },
             {
               "Last": 31.32,
               "Chg": "4.15",
               "ChgPct": "15.27",
-              "IsOpen": "0",
+              "IsOpen": "1",
               "Name": "10-2 Yield Spread",
               "pair": 1141794,
               "symbol": "US2US10=RR",
@@ -4447,10 +4435,10 @@
         {
           "_collection": [
             {
-              "Last": 129.22,
-              "Chg": "6.01",
-              "ChgPct": "4.88",
-              "IsOpen": "0",
+              "Last": 130.82,
+              "Chg": "1.6",
+              "ChgPct": "1.24",
+              "IsOpen": "1",
               "Name": "Anthropic",
               "pair": 1244280,
               "symbol": "ANT",
@@ -4466,21 +4454,21 @@
               "pair_type": "Equities",
               "extended_session": {
                 "aftermarket": {
-                  "change": 0.77,
-                  "change_percent": 0.59,
-                  "last_step_direction": "Up",
-                  "price": 129.99,
-                  "shown_date_time": "2026-12-16T00:37:23.001Z",
-                  "volume": 4345823
+                  "change": 4.59,
+                  "change_percent": 3.55,
+                  "last_step_direction": "Down",
+                  "price": 133.81,
+                  "shown_date_time": "2026-12-16T08:59:33.863Z",
+                  "volume": 4419336
                 },
-                "extended_period_type": "Aftermarket",
+                "extended_period_type": "None",
                 "premarket": {
-                  "change": 2.29,
-                  "change_percent": 1.86,
+                  "change": 3.54,
+                  "change_percent": 2.74,
                   "last_step_direction": "Up",
-                  "price": 125.5,
-                  "shown_date_time": "2026-12-15T14:29:43Z",
-                  "volume": 11300000
+                  "price": 132.76,
+                  "shown_date_time": "2026-12-16T14:29:42Z",
+                  "volume": 8240000
                 }
               },
               "avg_volume": "230581780",
@@ -4488,13 +4476,13 @@
               "flag_hover_title": "United States",
               "last_pair_decimal": "2",
               "ticker": "",
-              "volume": "168160684"
+              "volume": "42722998"
             },
             {
-              "Last": 119.22,
-              "Chg": "-4.4",
-              "ChgPct": "-3.56",
-              "IsOpen": "0",
+              "Last": 120.18,
+              "Chg": "0.96",
+              "ChgPct": "0.8",
+              "IsOpen": "1",
               "Name": "NVIDIA",
               "pair": 6497,
               "symbol": "NVDA",
@@ -4510,21 +4498,21 @@
               "pair_type": "Equities",
               "extended_session": {
                 "aftermarket": {
-                  "change": -1.57,
-                  "change_percent": -1.32,
+                  "change": 2.11,
+                  "change_percent": 1.77,
                   "last_step_direction": "Up",
-                  "price": 117.65,
-                  "shown_date_time": "2026-12-16T00:37:28.385Z",
-                  "volume": 27251241
+                  "price": 121.33,
+                  "shown_date_time": "2026-12-16T08:59:28.572Z",
+                  "volume": 27903850
                 },
-                "extended_period_type": "Aftermarket",
+                "extended_period_type": "None",
                 "premarket": {
-                  "change": -0.44,
-                  "change_percent": -0.36,
-                  "last_step_direction": "Down",
-                  "price": 123.18,
-                  "shown_date_time": "2026-12-15T14:28:00Z",
-                  "volume": 8440000
+                  "change": 2.58,
+                  "change_percent": 2.16,
+                  "last_step_direction": "Up",
+                  "price": 121.8,
+                  "shown_date_time": "2026-12-16T14:28:01Z",
+                  "volume": 19540000
                 }
               },
               "avg_volume": "212917142",
@@ -4532,13 +4520,13 @@
               "flag_hover_title": "United States",
               "last_pair_decimal": "2",
               "ticker": "",
-              "volume": "275610896"
+              "volume": "86044465"
             },
             {
-              "Last": 327.68,
-              "Chg": "-4.99",
-              "ChgPct": "-1.5",
-              "IsOpen": "0",
+              "Last": 325.03,
+              "Chg": "-2.65",
+              "ChgPct": "-0.81",
+              "IsOpen": "1",
               "Name": "Apple",
               "pair": 6408,
               "symbol": "AAPL",
@@ -4554,21 +4542,21 @@
               "pair_type": "Equities",
               "extended_session": {
                 "aftermarket": {
-                  "change": -0.29,
-                  "change_percent": -0.09,
+                  "change": 1.24,
+                  "change_percent": 0.38,
                   "last_step_direction": "Up",
-                  "price": 327.39,
-                  "shown_date_time": "2026-12-16T00:37:29.001Z",
-                  "volume": 3090814
+                  "price": 328.92,
+                  "shown_date_time": "2026-12-16T08:59:57.265Z",
+                  "volume": 3096137
                 },
-                "extended_period_type": "Aftermarket",
+                "extended_period_type": "None",
                 "premarket": {
-                  "change": -0.46,
-                  "change_percent": -0.14,
+                  "change": -1.47,
+                  "change_percent": -0.45,
                   "last_step_direction": "Down",
-                  "price": 332.21,
-                  "shown_date_time": "2026-12-15T14:28:02Z",
-                  "volume": 371580
+                  "price": 326.21,
+                  "shown_date_time": "2026-12-16T14:28:01Z",
+                  "volume": 718980
                 }
               },
               "avg_volume": "42634225",
@@ -4576,13 +4564,13 @@
               "flag_hover_title": "United States",
               "last_pair_decimal": "2",
               "ticker": "",
-              "volume": "37315176"
+              "volume": "10319389"
             },
             {
-              "Last": 262.57,
-              "Chg": "-4.02",
-              "ChgPct": "-1.51",
-              "IsOpen": "0",
+              "Last": 261.48,
+              "Chg": "-1.09",
+              "ChgPct": "-0.42",
+              "IsOpen": "1",
               "Name": "Alphabet A",
               "pair": 6369,
               "symbol": "GOOGL",
@@ -4598,21 +4586,21 @@
               "pair_type": "Equities",
               "extended_session": {
                 "aftermarket": {
-                  "change": -2.07,
-                  "change_percent": -0.79,
+                  "change": 1.38,
+                  "change_percent": 0.53,
                   "last_step_direction": "Up",
-                  "price": 260.5,
-                  "shown_date_time": "2026-12-16T00:37:29.88Z",
-                  "volume": 4503473
+                  "price": 263.95,
+                  "shown_date_time": "2026-12-16T08:59:00.723Z",
+                  "volume": 4520402
                 },
-                "extended_period_type": "Aftermarket",
+                "extended_period_type": "None",
                 "premarket": {
-                  "change": 2.14,
-                  "change_percent": 0.8,
+                  "change": 0.9,
+                  "change_percent": 0.34,
                   "last_step_direction": "Up",
-                  "price": 268.73,
-                  "shown_date_time": "2026-12-15T14:28:02Z",
-                  "volume": 582940
+                  "price": 263.47,
+                  "shown_date_time": "2026-12-16T14:28:01Z",
+                  "volume": 1640000
                 }
               },
               "avg_volume": "34101467",
@@ -4620,13 +4608,13 @@
               "flag_hover_title": "United States",
               "last_pair_decimal": "2",
               "ticker": "",
-              "volume": "25663112"
+              "volume": "7532434"
             },
             {
-              "Last": 366.18,
-              "Chg": "3.61",
-              "ChgPct": "1",
-              "IsOpen": "0",
+              "Last": 364.1,
+              "Chg": "-2.09",
+              "ChgPct": "-0.57",
+              "IsOpen": "1",
               "Name": "Tesla",
               "pair": 13994,
               "symbol": "TSLA",
@@ -4642,21 +4630,21 @@
               "pair_type": "Equities",
               "extended_session": {
                 "aftermarket": {
-                  "change": -2.12,
-                  "change_percent": -0.58,
-                  "last_step_direction": "Up",
-                  "price": 364.06,
-                  "shown_date_time": "2026-12-16T00:37:28.585Z",
-                  "volume": 2195518
+                  "change": 7.04,
+                  "change_percent": 1.92,
+                  "last_step_direction": "Down",
+                  "price": 373.22,
+                  "shown_date_time": "2026-12-16T08:59:45.617Z",
+                  "volume": 2215373
                 },
-                "extended_period_type": "Aftermarket",
+                "extended_period_type": "None",
                 "premarket": {
-                  "change": 13.12,
-                  "change_percent": 3.62,
+                  "change": 5.01,
+                  "change_percent": 1.37,
                   "last_step_direction": "Up",
-                  "price": 375.69,
-                  "shown_date_time": "2026-12-15T14:28:02Z",
-                  "volume": 1880000
+                  "price": 371.19,
+                  "shown_date_time": "2026-12-16T14:28:00Z",
+                  "volume": 1120000
                 }
               },
               "avg_volume": "36652392",
@@ -4664,13 +4652,13 @@
               "flag_hover_title": "United States",
               "last_pair_decimal": "2",
               "ticker": "",
-              "volume": "28966818"
+              "volume": "7632815"
             },
             {
-              "Last": 250.87,
-              "Chg": "-2.41",
-              "ChgPct": "-0.95",
-              "IsOpen": "0",
+              "Last": 247.08,
+              "Chg": "-3.79",
+              "ChgPct": "-1.51",
+              "IsOpen": "1",
               "Name": "Amazon.com",
               "pair": 6435,
               "symbol": "AMZN",
@@ -4686,21 +4674,21 @@
               "pair_type": "Equities",
               "extended_session": {
                 "aftermarket": {
-                  "change": -1.14,
-                  "change_percent": -0.45,
+                  "change": 0.71,
+                  "change_percent": 0.28,
                   "last_step_direction": "Down",
-                  "price": 249.73,
-                  "shown_date_time": "2026-12-16T00:37:24.297Z",
-                  "volume": 5093376
+                  "price": 251.58,
+                  "shown_date_time": "2026-12-16T08:51:19.931Z",
+                  "volume": 5110195
                 },
-                "extended_period_type": "Aftermarket",
+                "extended_period_type": "None",
                 "premarket": {
-                  "change": 3.98,
-                  "change_percent": 1.57,
-                  "last_step_direction": "Up",
-                  "price": 257.26,
-                  "shown_date_time": "2026-12-15T14:28:00Z",
-                  "volume": 637450
+                  "change": -1.04,
+                  "change_percent": -0.41,
+                  "last_step_direction": "Down",
+                  "price": 249.83,
+                  "shown_date_time": "2026-12-16T14:28:02Z",
+                  "volume": 984500
                 }
               },
               "avg_volume": "42657356",
@@ -4708,13 +4696,13 @@
               "flag_hover_title": "United States",
               "last_pair_decimal": "2",
               "ticker": "",
-              "volume": "32677009"
+              "volume": "10144746"
             },
             {
-              "Last": 657.72,
-              "Chg": "-1.42",
-              "ChgPct": "-0.22",
-              "IsOpen": "0",
+              "Last": 671.94,
+              "Chg": "14.22",
+              "ChgPct": "2.16",
+              "IsOpen": "1",
               "Name": "Meta Platforms",
               "pair": 26490,
               "symbol": "META",
@@ -4730,21 +4718,21 @@
               "pair_type": "Equities",
               "extended_session": {
                 "aftermarket": {
-                  "change": -3.22,
-                  "change_percent": -0.49,
+                  "change": 6.43,
+                  "change_percent": 0.98,
                   "last_step_direction": "Down",
-                  "price": 654.5,
-                  "shown_date_time": "2026-12-16T00:37:30.343Z",
-                  "volume": 664252
+                  "price": 664.15,
+                  "shown_date_time": "2026-12-16T08:58:54.62Z",
+                  "volume": 666338
                 },
-                "extended_period_type": "Aftermarket",
+                "extended_period_type": "None",
                 "premarket": {
-                  "change": 16.34,
-                  "change_percent": 2.48,
+                  "change": 11.37,
+                  "change_percent": 1.73,
                   "last_step_direction": "Up",
-                  "price": 675.48,
-                  "shown_date_time": "2026-12-15T14:28:00Z",
-                  "volume": 966190
+                  "price": 669.09,
+                  "shown_date_time": "2026-12-16T14:28:01Z",
+                  "volume": 382500
                 }
               },
               "avg_volume": "20145704",
@@ -4752,7 +4740,7 @@
               "flag_hover_title": "United States",
               "last_pair_decimal": "2",
               "ticker": "",
-              "volume": "11487747"
+              "volume": "3469753"
             }
           ]
         }
@@ -4763,102 +4751,102 @@
           "edition": "www",
           "_collection": [
             {
-              "Name": "NVDA",
-              "Last": "119.22",
-              "ChgPct": "-3.56",
-              "ChgPctFormatted": "-3.56%",
-              "Volume": "275.61M",
-              "pair": 6497,
-              "url": "/equities/nvidia-corp",
-              "name": "NVIDIA Corporation",
-              "derived": false,
-              "change_percentage_decimal_precision": "2",
-              "exchange_id": "2",
-              "IsOpen": "0"
-            },
-            {
               "Name": "MU",
-              "Last": "743.26",
-              "ChgPct": "0.49",
-              "ChgPctFormatted": "0.49%",
-              "Volume": "37.60M",
+              "Last": "786.56",
+              "ChgPct": "5.83",
+              "ChgPctFormatted": "5.83%",
+              "Volume": "14.18M",
               "pair": 8092,
               "url": "/equities/micron-tech",
               "name": "Micron Technology Inc",
               "derived": false,
               "change_percentage_decimal_precision": "2",
               "exchange_id": "2",
-              "IsOpen": "0"
+              "IsOpen": "1"
+            },
+            {
+              "Name": "NVDA",
+              "Last": "120.18",
+              "ChgPct": "0.8",
+              "ChgPctFormatted": "0.80%",
+              "Volume": "86.04M",
+              "pair": 6497,
+              "url": "/equities/nvidia-corp",
+              "name": "NVIDIA Corporation",
+              "derived": false,
+              "change_percentage_decimal_precision": "2",
+              "exchange_id": "2",
+              "IsOpen": "1"
             },
             {
               "Name": "ANT",
-              "Last": "129.22",
-              "ChgPct": "4.88",
-              "ChgPctFormatted": "4.88%",
-              "Volume": "168.16M",
+              "Last": "130.82",
+              "ChgPct": "1.24",
+              "ChgPctFormatted": "1.24%",
+              "Volume": "42.72M",
               "pair": 1244280,
               "url": "/equities/anthropic",
               "name": "Anthropic, PBC",
               "derived": false,
               "change_percentage_decimal_precision": "2",
               "exchange_id": "2",
-              "IsOpen": "0"
+              "IsOpen": "1"
             },
             {
               "Name": "SPCX",
-              "Last": "149.25",
-              "ChgPct": "1.57",
-              "ChgPctFormatted": "1.57%",
-              "Volume": "103.59M",
+              "Last": "149.08",
+              "ChgPct": "-0.11",
+              "ChgPctFormatted": "-0.11%",
+              "Volume": "28.03M",
               "pair": 1243846,
               "url": "/equities/spacex",
               "name": "Space Exploration Technologies Corp",
               "derived": false,
               "change_percentage_decimal_precision": "2",
               "exchange_id": "2",
-              "IsOpen": "0"
+              "IsOpen": "1"
+            },
+            {
+              "Name": "AMD",
+              "Last": "441.55",
+              "ChgPct": "6.2",
+              "ChgPctFormatted": "6.20%",
+              "Volume": "8.90M",
+              "pair": 8274,
+              "url": "/equities/adv-micro-device",
+              "name": "Advanced Micro Devices Inc",
+              "derived": false,
+              "change_percentage_decimal_precision": "2",
+              "exchange_id": "2",
+              "IsOpen": "1"
+            },
+            {
+              "Name": "SNDK",
+              "Last": "89.58",
+              "ChgPct": "8.91",
+              "ChgPctFormatted": "8.91%",
+              "Volume": "41.89M",
+              "pair": 6400,
+              "url": "/equities/sandisk-corp",
+              "name": "SanDisk Corporation",
+              "derived": false,
+              "change_percentage_decimal_precision": "2",
+              "exchange_id": "2",
+              "IsOpen": "1"
             },
             {
               "Name": "AAPL",
-              "Last": "327.68",
-              "ChgPct": "-1.5",
-              "ChgPctFormatted": "-1.50%",
-              "Volume": "37.32M",
+              "Last": "325.03",
+              "ChgPct": "-0.81",
+              "ChgPctFormatted": "-0.81%",
+              "Volume": "10.32M",
               "pair": 6408,
               "url": "/equities/apple-computer-inc",
               "name": "Apple Inc",
               "derived": false,
               "change_percentage_decimal_precision": "2",
               "exchange_id": "2",
-              "IsOpen": "0"
-            },
-            {
-              "Name": "MSFT",
-              "Last": "422.28",
-              "ChgPct": "-1.38",
-              "ChgPctFormatted": "-1.38%",
-              "Volume": "26.01M",
-              "pair": 252,
-              "url": "/equities/microsoft-corp",
-              "name": "Microsoft Corporation",
-              "derived": false,
-              "change_percentage_decimal_precision": "2",
-              "exchange_id": "2",
-              "IsOpen": "0"
-            },
-            {
-              "Name": "TSLA",
-              "Last": "366.18",
-              "ChgPct": "1",
-              "ChgPctFormatted": "1.00%",
-              "Volume": "28.97M",
-              "pair": 13994,
-              "url": "/equities/tesla-motors",
-              "name": "Tesla Inc",
-              "derived": false,
-              "change_percentage_decimal_precision": "2",
-              "exchange_id": "2",
-              "IsOpen": "0"
+              "IsOpen": "1"
             }
           ]
         }
@@ -4869,102 +4857,102 @@
           "edition": "www",
           "_collection": [
             {
-              "Name": "ORCL",
-              "Last": "108.32",
-              "ChgPct": "9.86",
-              "ChgPctFormatted": "9.86%",
-              "Volume": "91.60M",
-              "pair": 274,
-              "url": "/equities/oracle-corp",
-              "name": "Oracle Corporation",
+              "Name": "JBL",
+              "Last": "269.20",
+              "ChgPct": "13.32",
+              "ChgPctFormatted": "13.32%",
+              "Volume": "1.73M",
+              "pair": 8181,
+              "url": "/equities/jabil-circuit",
+              "name": "Jabil Inc",
               "derived": false,
               "change_percentage_decimal_precision": "2",
               "exchange_id": "1",
-              "IsOpen": "0"
+              "IsOpen": "1"
             },
             {
-              "Name": "DDOG",
-              "Last": "187.03",
-              "ChgPct": "6.27",
-              "ChgPctFormatted": "6.27%",
-              "Volume": "6.60M",
-              "pair": 1152784,
-              "url": "/equities/datadog-inc",
-              "name": "Datadog Inc",
+              "Name": "SNDK",
+              "Last": "89.58",
+              "ChgPct": "8.91",
+              "ChgPctFormatted": "8.91%",
+              "Volume": "41.89M",
+              "pair": 6400,
+              "url": "/equities/sandisk-corp",
+              "name": "SanDisk Corporation",
               "derived": false,
               "change_percentage_decimal_precision": "2",
               "exchange_id": "2",
-              "IsOpen": "0"
+              "IsOpen": "1"
             },
             {
-              "Name": "IRM",
-              "Last": "105.58",
-              "ChgPct": "4.62",
-              "ChgPctFormatted": "4.62%",
-              "Volume": "1.55M",
-              "pair": 13852,
-              "url": "/equities/iron-mountain-inc",
-              "name": "Iron Mountain Incorporated",
-              "derived": false,
-              "change_percentage_decimal_precision": "2",
-              "exchange_id": "1",
-              "IsOpen": "0"
-            },
-            {
-              "Name": "MOH",
-              "Last": "213.90",
-              "ChgPct": "4.55",
-              "ChgPctFormatted": "4.55%",
-              "Volume": "1.11M",
-              "pair": 20651,
-              "url": "/equities/molina-healthcare-inc",
-              "name": "Molina Healthcare Inc",
-              "derived": false,
-              "change_percentage_decimal_precision": "2",
-              "exchange_id": "1",
-              "IsOpen": "0"
-            },
-            {
-              "Name": "CRWV",
-              "Last": "41.24",
-              "ChgPct": "4.27",
-              "ChgPctFormatted": "4.27%",
-              "Volume": "51.02M",
-              "pair": 1228090,
-              "url": "/equities/coreweave",
-              "name": "CoreWeave Inc",
+              "Name": "TRMB",
+              "Last": "55.74",
+              "ChgPct": "8.02",
+              "ChgPctFormatted": "8.02%",
+              "Volume": "1.44M",
+              "pair": 39337,
+              "url": "/equities/trimble-navigation-ltd",
+              "name": "Trimble Inc",
               "derived": false,
               "change_percentage_decimal_precision": "2",
               "exchange_id": "2",
-              "IsOpen": "0"
+              "IsOpen": "1"
             },
             {
-              "Name": "EQIX",
-              "Last": "1,020.18",
-              "ChgPct": "4.27",
-              "ChgPctFormatted": "4.27%",
-              "Volume": "587.46K",
-              "pair": 13067,
-              "url": "/equities/equinix,-inc.",
-              "name": "Equinix Inc",
+              "Name": "TER",
+              "Last": "233.54",
+              "ChgPct": "7.17",
+              "ChgPctFormatted": "7.17%",
+              "Volume": "753.53K",
+              "pair": 8362,
+              "url": "/equities/teradyne-inc",
+              "name": "Teradyne Inc",
               "derived": false,
               "change_percentage_decimal_precision": "2",
               "exchange_id": "2",
-              "IsOpen": "0"
+              "IsOpen": "1"
             },
             {
-              "Name": "FFIV",
-              "Last": "410.68",
-              "ChgPct": "4.18",
-              "ChgPctFormatted": "4.18%",
-              "Volume": "1.28M",
-              "pair": 13763,
-              "url": "/equities/f5-networks-inc",
-              "name": "F5, Inc",
+              "Name": "STX",
+              "Last": "548.37",
+              "ChgPct": "7.38",
+              "ChgPctFormatted": "7.38%",
+              "Volume": "911.94K",
+              "pair": 8940,
+              "url": "/equities/seagate-technology",
+              "name": "Seagate Technology PLC",
               "derived": false,
               "change_percentage_decimal_precision": "2",
               "exchange_id": "2",
-              "IsOpen": "0"
+              "IsOpen": "1"
+            },
+            {
+              "Name": "LRCX",
+              "Last": "183.36",
+              "ChgPct": "7.06",
+              "ChgPctFormatted": "7.06%",
+              "Volume": "2.52M",
+              "pair": 6445,
+              "url": "/equities/lam-research-corp",
+              "name": "Lam Research Corp",
+              "derived": false,
+              "change_percentage_decimal_precision": "2",
+              "exchange_id": "2",
+              "IsOpen": "1"
+            },
+            {
+              "Name": "WDC",
+              "Last": "335.19",
+              "ChgPct": "7.03",
+              "ChgPctFormatted": "7.03%",
+              "Volume": "1.64M",
+              "pair": 8117,
+              "url": "/equities/western-digital",
+              "name": "Western Digital Corporation",
+              "derived": false,
+              "change_percentage_decimal_precision": "2",
+              "exchange_id": "2",
+              "IsOpen": "1"
             }
           ]
         }
@@ -4975,102 +4963,102 @@
           "edition": "www",
           "_collection": [
             {
-              "Name": "AZO",
-              "Last": "2,954.18",
-              "ChgPct": "-5.7",
-              "ChgPctFormatted": "-5.70%",
-              "Volume": "215.23K",
-              "pair": 8282,
-              "url": "/equities/autozone-inc",
-              "name": "AutoZone Inc",
-              "derived": false,
-              "change_percentage_decimal_precision": "2",
-              "exchange_id": "1",
-              "IsOpen": "0"
-            },
-            {
-              "Name": "BLDR",
-              "Last": "47.95",
-              "ChgPct": "-5.37",
-              "ChgPctFormatted": "-5.37%",
-              "Volume": "3.18M",
-              "pair": 15572,
-              "url": "/equities/builders-firstsou",
-              "name": "Builders FirstSource Inc",
-              "derived": false,
-              "change_percentage_decimal_precision": "2",
-              "exchange_id": "1",
-              "IsOpen": "0"
-            },
-            {
-              "Name": "JKHY",
-              "Last": "145.03",
-              "ChgPct": "-5.36",
-              "ChgPctFormatted": "-5.36%",
-              "Volume": "1.48M",
-              "pair": 16428,
-              "url": "/equities/jack-henry---asso",
-              "name": "Jack Henry & Associates Inc",
+              "Name": "RKLB",
+              "Last": "51.53",
+              "ChgPct": "-9.64",
+              "ChgPctFormatted": "-9.64%",
+              "Volume": "11.47M",
+              "pair": 1169889,
+              "url": "/equities/vector-acquisition",
+              "name": "Rocket Lab Corp",
               "derived": false,
               "change_percentage_decimal_precision": "2",
               "exchange_id": "2",
-              "IsOpen": "0"
+              "IsOpen": "1"
             },
             {
-              "Name": "ULTA",
-              "Last": "599.20",
-              "ChgPct": "-5.12",
-              "ChgPctFormatted": "-5.12%",
-              "Volume": "945.50K",
-              "pair": 39338,
-              "url": "/equities/ulta-salon-cosmetics---fragrance",
-              "name": "Ulta Beauty Inc",
+              "Name": "MSTR",
+              "Last": "52.78",
+              "ChgPct": "-7.02",
+              "ChgPctFormatted": "-7.02%",
+              "Volume": "12.64M",
+              "pair": 16678,
+              "url": "/equities/microstrategy-inc",
+              "name": "Strategy Inc",
               "derived": false,
               "change_percentage_decimal_precision": "2",
               "exchange_id": "2",
-              "IsOpen": "0"
+              "IsOpen": "1"
             },
             {
-              "Name": "KMX",
-              "Last": "48.05",
-              "ChgPct": "-5.04",
-              "ChgPctFormatted": "-5.04%",
-              "Volume": "3.79M",
-              "pair": 13836,
-              "url": "/equities/carmax-inc",
-              "name": "CarMax Inc",
+              "Name": "ACN",
+              "Last": "214.70",
+              "ChgPct": "-5.74",
+              "ChgPctFormatted": "-5.74%",
+              "Volume": "2.67M",
+              "pair": 7884,
+              "url": "/equities/accenture-ltd",
+              "name": "Accenture plc",
               "derived": false,
               "change_percentage_decimal_precision": "2",
               "exchange_id": "1",
-              "IsOpen": "0"
+              "IsOpen": "1"
             },
             {
-              "Name": "NVR",
-              "Last": "4,943.94",
-              "ChgPct": "-4.96",
-              "ChgPctFormatted": "-4.96%",
-              "Volume": "28.86K",
-              "pair": 21255,
-              "url": "/equities/nvr-inc",
-              "name": "NVR Inc",
+              "Name": "OMC",
+              "Last": "83.72",
+              "ChgPct": "-4.49",
+              "ChgPctFormatted": "-4.49%",
+              "Volume": "692.96K",
+              "pair": 8129,
+              "url": "/equities/omnicom-gp-inc",
+              "name": "Omnicom Group Inc",
               "derived": false,
               "change_percentage_decimal_precision": "2",
               "exchange_id": "1",
-              "IsOpen": "0"
+              "IsOpen": "1"
             },
             {
-              "Name": "EXPE",
-              "Last": "228.86",
-              "ChgPct": "-4.93",
-              "ChgPctFormatted": "-4.93%",
-              "Volume": "1.79M",
-              "pair": 6449,
-              "url": "/equities/expedia",
-              "name": "Expedia Inc",
+              "Name": "CRM",
+              "Last": "154.57",
+              "ChgPct": "-4.05",
+              "ChgPctFormatted": "-4.05%",
+              "Volume": "3.47M",
+              "pair": 8294,
+              "url": "/equities/salesforce-com",
+              "name": "Salesforce Inc",
+              "derived": false,
+              "change_percentage_decimal_precision": "2",
+              "exchange_id": "1",
+              "IsOpen": "1"
+            },
+            {
+              "Name": "CTSH",
+              "Last": "57.25",
+              "ChgPct": "-3.31",
+              "ChgPctFormatted": "-3.31%",
+              "Volume": "862.39K",
+              "pair": 6454,
+              "url": "/equities/cognizant-technology-solutio",
+              "name": "Cognizant Technology Solutions Corp",
               "derived": false,
               "change_percentage_decimal_precision": "2",
               "exchange_id": "2",
-              "IsOpen": "0"
+              "IsOpen": "1"
+            },
+            {
+              "Name": "TTWO",
+              "Last": "201.25",
+              "ChgPct": "-3.1",
+              "ChgPctFormatted": "-3.10%",
+              "Volume": "721.98K",
+              "pair": 13995,
+              "url": "/equities/take-two-interactive",
+              "name": "Take-Two Interactive Software Inc",
+              "derived": false,
+              "change_percentage_decimal_precision": "2",
+              "exchange_id": "2",
+              "IsOpen": "1"
             }
           ]
         }
@@ -5081,12 +5069,12 @@
           "edition": "www",
           "_collection": [
             {
-              "last": "119.22",
-              "high": "123.57",
-              "low": "119.11",
-              "change": "-4.4",
-              "changePercent": "-3.56",
-              "time": 1797368399,
+              "last": "120.18",
+              "high": "123.83",
+              "low": "120.11",
+              "change": "0.96",
+              "changePercent": "0.8",
+              "time": 1797435170,
               "month": "",
               "instrumentId": 6497,
               "flag": {
@@ -5104,20 +5092,20 @@
                 "changePercent": 2
               },
               "symbol": "NVDA",
-              "isOpen": "0",
+              "isOpen": "1",
               "ticker": "",
               "avgVolume": "212917142",
-              "_liveVolume": 275610896,
+              "_liveVolume": 86044465,
               "exchangeId": "2",
-              "volume": "275.61M"
+              "volume": "86.04M"
             },
             {
-              "last": "108.32",
-              "high": "110.29",
-              "low": "101.58",
-              "change": "9.72",
-              "changePercent": "9.86",
-              "time": 1797368399,
+              "last": "110.65",
+              "high": "115.58",
+              "low": "110.00",
+              "change": "2.33",
+              "changePercent": "2.15",
+              "time": 1797435171,
               "month": "",
               "instrumentId": 274,
               "flag": {
@@ -5135,20 +5123,20 @@
                 "changePercent": 2
               },
               "symbol": "ORCL",
-              "isOpen": "0",
+              "isOpen": "1",
               "ticker": "",
               "avgVolume": "35947452",
-              "_liveVolume": 91595961,
+              "_liveVolume": 18983012,
               "exchangeId": "1",
-              "volume": "91.60M"
+              "volume": "18.98M"
             },
             {
-              "last": "129.22",
-              "high": "131.84",
-              "low": "123.31",
-              "change": "6.01",
-              "changePercent": "4.88",
-              "time": 1797368399,
+              "last": "130.82",
+              "high": "134.46",
+              "low": "130.34",
+              "change": "1.6",
+              "changePercent": "1.24",
+              "time": 1797435169,
               "month": "",
               "instrumentId": 1244280,
               "flag": {
@@ -5166,20 +5154,20 @@
                 "changePercent": 2
               },
               "symbol": "ANT",
-              "isOpen": "0",
+              "isOpen": "1",
               "ticker": "",
               "avgVolume": "230581780",
-              "_liveVolume": 168160684,
+              "_liveVolume": 42722998,
               "exchangeId": "2",
-              "volume": "168.16M"
+              "volume": "42.72M"
             },
             {
-              "last": "743.26",
-              "high": "776.59",
-              "low": "742.00",
-              "change": "3.61",
-              "changePercent": "0.49",
-              "time": 1797368399,
+              "last": "786.56",
+              "high": "799.00",
+              "low": "780.21",
+              "change": "43.3",
+              "changePercent": "5.83",
+              "time": 1797435170,
               "month": "",
               "instrumentId": 8092,
               "flag": {
@@ -5197,20 +5185,20 @@
                 "changePercent": 2
               },
               "symbol": "MU",
-              "isOpen": "0",
+              "isOpen": "1",
               "ticker": "",
               "avgVolume": "31917342",
-              "_liveVolume": 37602054,
+              "_liveVolume": 14178627,
               "exchangeId": "2",
-              "volume": "37.60M"
+              "volume": "14.18M"
             },
             {
-              "last": "82.25",
-              "high": "89.78",
-              "low": "82.11",
-              "change": "-3.95",
-              "changePercent": "-4.58",
-              "time": 1797368399,
+              "last": "89.58",
+              "high": "91.58",
+              "low": "86.90",
+              "change": "7.33",
+              "changePercent": "8.91",
+              "time": 1797435172,
               "month": "",
               "instrumentId": 6400,
               "flag": {
@@ -5228,51 +5216,20 @@
                 "changePercent": 2
               },
               "symbol": "SNDK",
-              "isOpen": "0",
+              "isOpen": "1",
               "ticker": "",
               "avgVolume": "92875540",
-              "_liveVolume": 88185121,
+              "_liveVolume": 41885509,
               "exchangeId": "2",
-              "volume": "88.19M"
+              "volume": "41.89M"
             },
             {
-              "last": "366.18",
-              "high": "379.02",
-              "low": "365.65",
-              "change": "3.61",
-              "changePercent": "1",
-              "time": 1797368399,
-              "month": "",
-              "instrumentId": 13994,
-              "flag": {
-                "name": "United States",
-                "code": ""
-              },
-              "name": {
-                "label": "Tesla",
-                "title": "Tesla Inc",
-                "derived": false,
-                "url": "/equities/tesla-motors"
-              },
-              "precision": {
-                "change": 2,
-                "changePercent": 2
-              },
-              "symbol": "TSLA",
-              "isOpen": "0",
-              "ticker": "",
-              "avgVolume": "36652392",
-              "_liveVolume": 28966818,
-              "exchangeId": "2",
-              "volume": "28.97M"
-            },
-            {
-              "last": "149.25",
-              "high": "150.38",
-              "low": "145.80",
-              "change": "2.3",
-              "changePercent": "1.57",
-              "time": 1797368399,
+              "last": "149.08",
+              "high": "151.00",
+              "low": "148.38",
+              "change": "-0.17",
+              "changePercent": "-0.11",
+              "time": 1797435169,
               "month": "",
               "instrumentId": 1243846,
               "flag": {
@@ -5290,82 +5247,51 @@
                 "changePercent": 2
               },
               "symbol": "SPCX",
-              "isOpen": "0",
+              "isOpen": "1",
               "ticker": "",
               "avgVolume": "102387932",
-              "_liveVolume": 103587970,
+              "_liveVolume": 28033317,
               "exchangeId": "2",
-              "volume": "103.59M"
+              "volume": "28.03M"
             },
             {
-              "last": "422.28",
-              "high": "436.30",
-              "low": "421.42",
-              "change": "-5.91",
-              "changePercent": "-1.38",
-              "time": 1797368399,
+              "last": "364.10",
+              "high": "371.61",
+              "low": "362.14",
+              "change": "-2.09",
+              "changePercent": "-0.57",
+              "time": 1797435169,
               "month": "",
-              "instrumentId": 252,
+              "instrumentId": 13994,
               "flag": {
                 "name": "United States",
                 "code": ""
               },
               "name": {
-                "label": "Microsoft",
-                "title": "Microsoft Corporation",
+                "label": "Tesla",
+                "title": "Tesla Inc",
                 "derived": false,
-                "url": "/equities/microsoft-corp"
+                "url": "/equities/tesla-motors"
               },
               "precision": {
                 "change": 2,
                 "changePercent": 2
               },
-              "symbol": "MSFT",
-              "isOpen": "0",
+              "symbol": "TSLA",
+              "isOpen": "1",
               "ticker": "",
-              "avgVolume": "25362937",
-              "_liveVolume": 26013506,
+              "avgVolume": "36652392",
+              "_liveVolume": 7632815,
               "exchangeId": "2",
-              "volume": "26.01M"
+              "volume": "7.63M"
             },
             {
-              "last": "327.68",
-              "high": "333.38",
-              "low": "327.63",
-              "change": "-4.99",
-              "changePercent": "-1.5",
-              "time": 1797368399,
-              "month": "",
-              "instrumentId": 6408,
-              "flag": {
-                "name": "United States",
-                "code": ""
-              },
-              "name": {
-                "label": "Apple",
-                "title": "Apple Inc",
-                "derived": false,
-                "url": "/equities/apple-computer-inc"
-              },
-              "precision": {
-                "change": 2,
-                "changePercent": 2
-              },
-              "symbol": "AAPL",
-              "isOpen": "0",
-              "ticker": "",
-              "avgVolume": "42634225",
-              "_liveVolume": 37315176,
-              "exchangeId": "2",
-              "volume": "37.32M"
-            },
-            {
-              "last": "415.79",
-              "high": "426.25",
-              "low": "403.69",
-              "change": "7.29",
-              "changePercent": "1.78",
-              "time": 1797368399,
+              "last": "441.55",
+              "high": "445.78",
+              "low": "429.73",
+              "change": "25.76",
+              "changePercent": "6.2",
+              "time": 1797435172,
               "month": "",
               "instrumentId": 8274,
               "flag": {
@@ -5383,20 +5309,82 @@
                 "changePercent": 2
               },
               "symbol": "AMD",
-              "isOpen": "0",
+              "isOpen": "1",
               "ticker": "",
               "avgVolume": "30187270",
-              "_liveVolume": 22343045,
+              "_liveVolume": 8897798,
               "exchangeId": "2",
-              "volume": "22.34M"
+              "volume": "8.90M"
             },
             {
-              "last": "262.57",
-              "high": "270.32",
-              "low": "262.23",
-              "change": "-4.02",
-              "changePercent": "-1.51",
-              "time": 1797368399,
+              "last": "420.35",
+              "high": "425.62",
+              "low": "419.21",
+              "change": "-1.93",
+              "changePercent": "-0.46",
+              "time": 1797435170,
+              "month": "",
+              "instrumentId": 252,
+              "flag": {
+                "name": "United States",
+                "code": ""
+              },
+              "name": {
+                "label": "Microsoft",
+                "title": "Microsoft Corporation",
+                "derived": false,
+                "url": "/equities/microsoft-corp"
+              },
+              "precision": {
+                "change": 2,
+                "changePercent": 2
+              },
+              "symbol": "MSFT",
+              "isOpen": "1",
+              "ticker": "",
+              "avgVolume": "25362937",
+              "_liveVolume": 6061958,
+              "exchangeId": "2",
+              "volume": "6.06M"
+            },
+            {
+              "last": "325.03",
+              "high": "327.32",
+              "low": "323.20",
+              "change": "-2.65",
+              "changePercent": "-0.81",
+              "time": 1797435170,
+              "month": "",
+              "instrumentId": 6408,
+              "flag": {
+                "name": "United States",
+                "code": ""
+              },
+              "name": {
+                "label": "Apple",
+                "title": "Apple Inc",
+                "derived": false,
+                "url": "/equities/apple-computer-inc"
+              },
+              "precision": {
+                "change": 2,
+                "changePercent": 2
+              },
+              "symbol": "AAPL",
+              "isOpen": "1",
+              "ticker": "",
+              "avgVolume": "42634225",
+              "_liveVolume": 10319389,
+              "exchangeId": "2",
+              "volume": "10.32M"
+            },
+            {
+              "last": "261.48",
+              "high": "263.39",
+              "low": "260.37",
+              "change": "-1.09",
+              "changePercent": "-0.42",
+              "time": 1797435169,
               "month": "",
               "instrumentId": 6369,
               "flag": {
@@ -5414,20 +5402,20 @@
                 "changePercent": 2
               },
               "symbol": "GOOGL",
-              "isOpen": "0",
+              "isOpen": "1",
               "ticker": "",
               "avgVolume": "34101467",
-              "_liveVolume": 25663112,
+              "_liveVolume": 7532434,
               "exchangeId": "2",
-              "volume": "25.66M"
+              "volume": "7.53M"
             },
             {
-              "last": "349.95",
-              "high": "359.22",
-              "low": "349.71",
-              "change": "1.83",
-              "changePercent": "0.53",
-              "time": 1797368399,
+              "last": "359.51",
+              "high": "365.45",
+              "low": "357.46",
+              "change": "9.56",
+              "changePercent": "2.73",
+              "time": 1797435171,
               "month": "",
               "instrumentId": 13969,
               "flag": {
@@ -5445,20 +5433,20 @@
                 "changePercent": 2
               },
               "symbol": "AVGO",
-              "isOpen": "0",
+              "isOpen": "1",
               "ticker": "",
               "avgVolume": "27392490",
-              "_liveVolume": 26278163,
+              "_liveVolume": 7073587,
               "exchangeId": "2",
-              "volume": "26.28M"
+              "volume": "7.07M"
             },
             {
-              "last": "56.76",
-              "high": "58.85",
-              "low": "56.59",
-              "change": "-2.29",
-              "changePercent": "-3.88",
-              "time": 1797368399,
+              "last": "52.78",
+              "high": "55.60",
+              "low": "52.72",
+              "change": "-3.99",
+              "changePercent": "-7.02",
+              "time": 1797435170,
               "month": "",
               "instrumentId": 16678,
               "flag": {
@@ -5476,51 +5464,20 @@
                 "changePercent": 2
               },
               "symbol": "MSTR",
-              "isOpen": "0",
+              "isOpen": "1",
               "ticker": "",
               "avgVolume": "24705651",
-              "_liveVolume": 27120629,
+              "_liveVolume": 12639914,
               "exchangeId": "2",
-              "volume": "27.12M"
+              "volume": "12.64M"
             },
             {
-              "last": "657.72",
-              "high": "678.41",
-              "low": "657.71",
-              "change": "-1.42",
-              "changePercent": "-0.22",
-              "time": 1797368399,
-              "month": "",
-              "instrumentId": 26490,
-              "flag": {
-                "name": "United States",
-                "code": ""
-              },
-              "name": {
-                "label": "Meta Platforms",
-                "title": "Meta Platforms Inc",
-                "derived": false,
-                "url": "/equities/facebook-inc"
-              },
-              "precision": {
-                "change": 2,
-                "changePercent": 2
-              },
-              "symbol": "META",
-              "isOpen": "0",
-              "ticker": "",
-              "avgVolume": "20145704",
-              "_liveVolume": 11487747,
-              "exchangeId": "2",
-              "volume": "11.49M"
-            },
-            {
-              "last": "11.840",
-              "high": "12.32",
-              "low": "11.47",
-              "change": "0.3",
-              "changePercent": "2.6",
-              "time": 1797368399,
+              "last": "11.730",
+              "high": "12.73",
+              "low": "11.72",
+              "change": "-0.11",
+              "changePercent": "-0.93",
+              "time": 1797435168,
               "month": "",
               "instrumentId": 1179808,
               "flag": {
@@ -5538,12 +5495,43 @@
                 "changePercent": 2
               },
               "symbol": "IREN",
-              "isOpen": "0",
+              "isOpen": "1",
               "ticker": "",
               "avgVolume": "64944479",
-              "_liveVolume": 65533144,
+              "_liveVolume": 23256060,
               "exchangeId": "2",
-              "volume": "65.53M"
+              "volume": "23.26M"
+            },
+            {
+              "last": "44.33",
+              "high": "45.74",
+              "low": "43.47",
+              "change": "3.09",
+              "changePercent": "7.49",
+              "time": 1797435171,
+              "month": "",
+              "instrumentId": 1228090,
+              "flag": {
+                "name": "United States",
+                "code": ""
+              },
+              "name": {
+                "label": "CoreWeave",
+                "title": "CoreWeave Inc",
+                "derived": false,
+                "url": "/equities/coreweave"
+              },
+              "precision": {
+                "change": 2,
+                "changePercent": 2
+              },
+              "symbol": "CRWV",
+              "isOpen": "1",
+              "ticker": "",
+              "avgVolume": "56980289",
+              "_liveVolume": 21920177,
+              "exchangeId": "2",
+              "volume": "21.92M"
             }
           ]
         }
@@ -6079,14 +6067,6 @@
         "yield": 2.85890327
       },
       {
-        "div_date": "2026-06-18T00:00:00Z",
-        "div_amount": 0.58,
-        "split_adj_div_amount": 0.58,
-        "div_payment_type": "Quarterly",
-        "pay_date": "2026-06-25T00:00:00Z",
-        "yield": 2.85714286
-      },
-      {
         "div_date": "2026-02-24T00:00:00Z",
         "div_amount": 0.93,
         "split_adj_div_amount": 0.93,
@@ -6213,13 +6193,21 @@
         "div_payment_type": "Quarterly",
         "pay_date": "2022-05-23T00:00:00Z",
         "yield": 1.80114723
+      },
+      {
+        "div_date": "2022-02-21T00:00:00Z",
+        "div_amount": 0.87,
+        "split_adj_div_amount": 0.87,
+        "div_payment_type": "Final",
+        "pay_date": "2022-03-03T00:00:00Z",
+        "yield": 1.65876777
       }
     ],
-    "cursor": "eyJkaXZfZGF0ZV9mcm9tIjoiMjAyMi0wNS0xMVQwMDowMDowMFoiLCJsaW1pdCI6MjB9",
+    "cursor": "eyJkaXZfZGF0ZV9mcm9tIjoiMjAyMi0wMi0yMVQwMDowMDowMFoiLCJsaW1pdCI6MjB9",
     "hasMoreDividends": true,
     "summary": {
       "annualized_payout": 3.56,
-      "dividend_yield": 4.65055519,
+      "dividend_yield": 4.68421053,
       "five_year_dividend_growth": 20.8456,
       "next_dividend_date": null,
       "payout_ratio": 62.3578
@@ -6230,7 +6218,7 @@
       "indicators": {
         "asset_turnover_ttm": {
           "define": "_financials_ratios_asset_turnover_ttm",
-          "industry_value": 0.42318142,
+          "industry_value": 0.42341276,
           "name": "Asset Turnover TTM",
           "non_currency_indicator": false,
           "percent_indicator": false,
@@ -6239,7 +6227,7 @@
         },
         "basic_eps_ann": {
           "define": "_financials_ratios_basic_eps_ann",
-          "industry_value": 1.81723793,
+          "industry_value": 1.79815586,
           "name": "Basic EPS ANN",
           "non_currency_indicator": false,
           "percent_indicator": false,
@@ -6248,7 +6236,7 @@
         },
         "beta": {
           "define": "_financials_ratios_beta",
-          "industry_value": 0.24352461,
+          "industry_value": 0.24478866,
           "name": "Beta",
           "non_currency_indicator": false,
           "percent_indicator": false,
@@ -6257,7 +6245,7 @@
         },
         "book_value_share_mrq": {
           "define": "_financials_ratios_book_value_share_mrq",
-          "industry_value": 17.91734451,
+          "industry_value": 17.97518601,
           "name": "Book Value/Share MRQ",
           "non_currency_indicator": false,
           "percent_indicator": false,
@@ -6266,7 +6254,7 @@
         },
         "cash_flow_share_ttm": {
           "define": "_financials_ratios_cash_flow_share_ttm",
-          "industry_value": 6.83317254,
+          "industry_value": 6.79203416,
           "name": "Cash Flow/Share TTM",
           "non_currency_indicator": true,
           "percent_indicator": false,
@@ -6275,7 +6263,7 @@
         },
         "cash_share_mrq": {
           "define": "_financials_ratios_cash_share_mrq",
-          "industry_value": 5.54804803,
+          "industry_value": 5.53810361,
           "name": "Cash/Share MRQ",
           "non_currency_indicator": false,
           "percent_indicator": false,
@@ -6284,7 +6272,7 @@
         },
         "current_ratio_mrq": {
           "define": "_financials_ratios_current_ratio_mrq",
-          "industry_value": 1.38334263,
+          "industry_value": 1.38024162,
           "name": "Current Ratio MRQ",
           "non_currency_indicator": false,
           "percent_indicator": false,
@@ -6293,7 +6281,7 @@
         },
         "diluted_eps_ann": {
           "define": "_financials_ratios_diluted_eps_ann",
-          "industry_value": 1.81696159,
+          "industry_value": 1.79787662,
           "name": "Diluted EPS ANN",
           "non_currency_indicator": false,
           "percent_indicator": false,
@@ -6302,7 +6290,7 @@
         },
         "dividend_growth_rate_ann": {
           "define": "_financials_ratios_dividend_growth_rate_ann",
-          "industry_value": -4.84289796,
+          "industry_value": -4.8425848,
           "name": "Dividend Growth Rate ANN",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6311,25 +6299,25 @@
         },
         "dividend_yield_5_year_avg_5ya": {
           "define": "_financials_ratios_dividend_yield_5_year_avg_5ya",
-          "industry_value": 4.46869563,
+          "industry_value": 4.71588155,
           "name": "Dividend Yield 5 Year Avg. 5YA",
           "non_currency_indicator": true,
           "percent_indicator": true,
           "translated_label": "Dividend Yield 5 Year Avg.",
-          "value": 4.646767
+          "value": 4.964704
         },
         "dividend_yield_ann": {
           "define": "_financials_ratios_dividend_yield_ann",
-          "industry_value": 4.24492049,
+          "industry_value": 4.47637628,
           "name": "Dividend Yield ANN",
           "non_currency_indicator": true,
           "percent_indicator": true,
           "translated_label": "Dividend Yield",
-          "value": 4.347291
+          "value": 4.644737
         },
         "eps_mrq_vs_qtr_1_yr_ago_mrq": {
           "define": "_financials_ratios_eps_mrq_vs_qtr_1_yr_ago_mrq",
-          "industry_value": 0.94536887,
+          "industry_value": 0.06507532,
           "name": "EPS(MRQ) vs Qtr. 1 Yr. Ago MRQ",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6338,7 +6326,7 @@
         },
         "eps_ttm_vs_ttm_1_yr_ago_ttm": {
           "define": "_financials_ratios_eps_ttm_vs_ttm_1_yr_ago_ttm",
-          "industry_value": 357.44097059,
+          "industry_value": 350.1650074,
           "name": "EPS(TTM) vs TTM 1 Yr. Ago TTM",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6347,7 +6335,7 @@
         },
         "five_year_capital_spending_growth_5ya": {
           "define": "_financials_ratios_five_year_capital_spending_growth_5ya",
-          "industry_value": -4.60694118,
+          "industry_value": -4.91721582,
           "name": "5 Year Capital Spending Growth 5YA",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6356,7 +6344,7 @@
         },
         "five_year_eps_growth_5ya": {
           "define": "_financials_ratios_five_year_eps_growth_5ya",
-          "industry_value": 18.41071304,
+          "industry_value": 18.44246056,
           "name": "5 Year EPS Growth 5YA",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6365,7 +6353,7 @@
         },
         "five_year_sales_growth_5ya": {
           "define": "_financials_ratios_five_year_sales_growth_5ya",
-          "industry_value": 22.68041969,
+          "industry_value": 22.93024926,
           "name": "5 Year Sales Growth 5YA",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6374,7 +6362,7 @@
         },
         "gross_margin_5ya": {
           "define": "_financials_ratios_gross_margin_5ya",
-          "industry_value": 23.38888202,
+          "industry_value": 23.71755008,
           "name": "Gross Margin 5YA",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6383,7 +6371,7 @@
         },
         "gross_margin_ttm": {
           "define": "_financials_ratios_gross_margin_ttm",
-          "industry_value": 33.35299347,
+          "industry_value": 33.44890802,
           "name": "Gross margin TTM",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6392,7 +6380,7 @@
         },
         "inventory_turnover_ttm": {
           "define": "_financials_ratios_inventory_turnover_ttm",
-          "industry_value": 293.58196679,
+          "industry_value": 299.53219116,
           "name": "Inventory Turnover TTM",
           "non_currency_indicator": false,
           "percent_indicator": false,
@@ -6401,7 +6389,7 @@
         },
         "lt_debt_to_equity_mrq": {
           "define": "_financials_ratios_lt_debt_to_equity_mrq",
-          "industry_value": 22.88717527,
+          "industry_value": 22.70523858,
           "name": "LT Debt to Equity MRQ",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6419,7 +6407,7 @@
         },
         "net_profit_margin_5ya": {
           "define": "_financials_ratios_net_profit_margin_5ya",
-          "industry_value": -72.9858641,
+          "industry_value": -71.62655826,
           "name": "Net Profit margin 5YA",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6428,7 +6416,7 @@
         },
         "net_profit_margin_ttm": {
           "define": "_financials_ratios_net_profit_margin_ttm",
-          "industry_value": -1.42934553,
+          "industry_value": -1.37223326,
           "name": "Net Profit margin TTM",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6437,7 +6425,7 @@
         },
         "operating_margin_5ya": {
           "define": "_financials_ratios_operating_margin_5ya",
-          "industry_value": -63.41559437,
+          "industry_value": -62.1413334,
           "name": "Operating margin 5YA",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6446,7 +6434,7 @@
         },
         "operating_margin_ttm": {
           "define": "_financials_ratios_operating_margin_ttm",
-          "industry_value": 6.49960376,
+          "industry_value": 6.5093255,
           "name": "Operating margin TTM",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6455,7 +6443,7 @@
         },
         "payout_ratio_ttm": {
           "define": "_financials_ratios_payout_ratio_ttm",
-          "industry_value": 50.64588976,
+          "industry_value": 50.61177068,
           "name": "Payout Ratio TTM",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6464,16 +6452,16 @@
         },
         "pe_ratio_ttm": {
           "define": "_financials_ratios_pe_ratio_ttm",
-          "industry_value": 18.76803541,
+          "industry_value": 19.12640014,
           "name": "P/E Ratio TTM",
           "non_currency_indicator": false,
           "percent_indicator": false,
           "translated_label": "P/E Ratio",
-          "value": 14.562085
+          "value": 14.42813678
         },
         "pretax_margin_5ya": {
           "define": "_financials_ratios_pretax_margin_5ya",
-          "industry_value": -68.87031402,
+          "industry_value": -67.54737479,
           "name": "Pretax margin 5YA",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6482,7 +6470,7 @@
         },
         "pretax_margin_ttm": {
           "define": "_financials_ratios_pretax_margin_ttm",
-          "industry_value": 4.44224791,
+          "industry_value": 4.43643073,
           "name": "Pretax margin TTM",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6491,52 +6479,52 @@
         },
         "price_to_book_mrq": {
           "define": "_financials_ratios_price_to_book_mrq",
-          "industry_value": 2.22291686,
+          "industry_value": 2.13725702,
           "name": "Price to Book MRQ",
           "non_currency_indicator": false,
           "percent_indicator": false,
           "translated_label": "Price to Book",
-          "value": 3.650146
+          "value": 3.416393
         },
         "price_to_cash_flow_mrq": {
           "define": "_financials_ratios_price_to_cash_flow_mrq",
-          "industry_value": 5.30483111,
+          "industry_value": 5.22348487,
           "name": "Price to Cash Flow MRQ",
           "non_currency_indicator": false,
           "percent_indicator": false,
           "translated_label": "Price to Cash Flow",
-          "value": 4.881132
+          "value": 4.568547
         },
         "price_to_free_cash_flow_ttm": {
           "define": "_financials_ratios_price_to_free_cash_flow_ttm",
-          "industry_value": -5.80095461,
+          "industry_value": -5.77967751,
           "name": "Price to Free Cash Flow TTM",
           "non_currency_indicator": false,
           "percent_indicator": false,
           "translated_label": "Price to Free Cash Flow",
-          "value": 9.383923
+          "value": 8.782982
         },
         "price_to_sales_ttm": {
           "define": "_financials_ratios_price_to_sales_ttm",
-          "industry_value": 4.89465982,
+          "industry_value": 4.7898499,
           "name": "Price to Sales TTM",
           "non_currency_indicator": false,
           "percent_indicator": false,
           "translated_label": "Price to Sales",
-          "value": 2.551565
+          "value": 2.388165
         },
         "price_to_tangible_book_mrq": {
           "define": "_financials_price_to_tangible_book_mrq",
-          "industry_value": 2.27204081,
+          "industry_value": 2.18565041,
           "name": "Price to Tangible Book MRQ",
           "non_currency_indicator": false,
           "percent_indicator": false,
           "translated_label": "Price to Tangible Book",
-          "value": 3.69458
+          "value": 3.457981
         },
         "quick_ratio_mrq": {
           "define": "_financials_ratios_quick_ratio_mrq",
-          "industry_value": 1.20643194,
+          "industry_value": 1.20299543,
           "name": "Quick Ratio MRQ",
           "non_currency_indicator": false,
           "percent_indicator": false,
@@ -6545,7 +6533,7 @@
         },
         "receivable_turnover_ttm": {
           "define": "_financials_ratios_receivable_turnover_ttm",
-          "industry_value": 29.52128047,
+          "industry_value": 29.14580379,
           "name": "Receivable Turnover TTM",
           "non_currency_indicator": false,
           "percent_indicator": false,
@@ -6554,7 +6542,7 @@
         },
         "return_on_assets_5ya": {
           "define": "_financials_ratios_return_on_assets_5ya",
-          "industry_value": 2.61123001,
+          "industry_value": 2.58985416,
           "name": "Return on Assets 5YA",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6563,7 +6551,7 @@
         },
         "return_on_assets_ttm": {
           "define": "_financials_ratios_return_on_assets_ttm",
-          "industry_value": 2.70513677,
+          "industry_value": 2.69397112,
           "name": "Return on Assets TTM",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6572,7 +6560,7 @@
         },
         "return_on_equity_5ya": {
           "define": "_financials_ratios_return_on_equity_5ya",
-          "industry_value": 4.17291376,
+          "industry_value": 4.16902862,
           "name": "Return on Equity 5YA",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6581,7 +6569,7 @@
         },
         "return_on_equity_ttm": {
           "define": "_financials_ratios_return_on_equity_ttm",
-          "industry_value": 3.85120971,
+          "industry_value": 3.81491522,
           "name": "Return on Equity TTM",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6590,7 +6578,7 @@
         },
         "return_on_investment_5ya": {
           "define": "_financials_ratios_return_on_investment_5ya",
-          "industry_value": 3.29033258,
+          "industry_value": 3.2642111,
           "name": "Return on Investment 5YA",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6599,7 +6587,7 @@
         },
         "return_on_investment_ttm": {
           "define": "_financials_ratios_return_on_investment_ttm",
-          "industry_value": 3.31780635,
+          "industry_value": 3.30492579,
           "name": "Return on Investment TTM",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6617,7 +6605,7 @@
         },
         "revenue_share_ttm": {
           "define": "_financials_ratios_revenue_share_ttm",
-          "industry_value": 18.37624809,
+          "industry_value": 18.38143323,
           "name": "Revenue/Share TTM",
           "non_currency_indicator": false,
           "percent_indicator": false,
@@ -6626,7 +6614,7 @@
         },
         "sales_mrq_vs_qtr_1_yr_ago_mrq": {
           "define": "_financials_ratios_sales_mrq_vs_qtr_1_yr_ago_mrq",
-          "industry_value": -2.70201092,
+          "industry_value": -2.93211014,
           "name": "Sales (MRQ) vs Qtr. 1 Yr. Ago MRQ",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6635,7 +6623,7 @@
         },
         "sales_ttm_vs_ttm_1_yr_ago_ttm": {
           "define": "_financials_ratios_sales_ttm_vs_ttm_1_yr_ago_ttm",
-          "industry_value": 0.31439974,
+          "industry_value": 0.24485802,
           "name": "Sales (TTM) vs TTM 1 Yr. Ago TTM",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6644,7 +6632,7 @@
         },
         "tangible_book_value_share_mrq": {
           "define": "_financials_ratios_tangible_book_value_share_mrq",
-          "industry_value": 17.37942631,
+          "industry_value": 17.42768794,
           "name": "Tangible Book Value/Share MRQ",
           "non_currency_indicator": false,
           "percent_indicator": false,
@@ -6653,7 +6641,7 @@
         },
         "total_debt_to_equity_mrq": {
           "define": "_financials_ratios_total_debt_to_equity_mrq",
-          "industry_value": 96.64490117,
+          "industry_value": 95.8555944,
           "name": "Total Debt to Equity MRQ",
           "non_currency_indicator": true,
           "percent_indicator": true,
@@ -6791,42 +6779,42 @@
       "value": [
         {
           "key": "pe_ltm",
-          "company": "15.046829",
+          "company": "14.977534",
           "peers": "7.182069",
           "sector": "9.206568",
           "format": "x.x"
         },
         {
           "key": "peg_ltm",
-          "company": "-0.898402",
-          "peers": "0.083009",
+          "company": "-0.894265",
+          "peers": "0.082252",
           "sector": "0.024861",
           "format": "d.dd"
         },
         {
           "key": "price_to_book",
-          "company": "3.623927",
+          "company": "3.607237",
           "peers": "1.256354",
           "sector": "1.370297",
           "format": "x.x"
         },
         {
           "key": "price_to_sales_ltm",
-          "company": "2.388165",
-          "peers": "1.886863",
+          "company": "2.377167",
+          "peers": "1.923032",
           "sector": "0.787353",
           "format": "x.x"
         },
         {
           "key": "analyst_target_upside",
-          "company": "0.142845",
-          "peers": "0.357150",
+          "company": "0.148133",
+          "peers": "0.331850",
           "sector": "0.333761",
           "format": "%.%"
         },
         {
           "key": "fair_value_upside",
-          "peers": "0.230300",
+          "peers": "0.237850",
           "sector": "0.156057",
           "format": "%.%"
         }
@@ -6834,8 +6822,8 @@
       "quote": [
         {
           "key": "marketcap",
-          "company": "3969.574316",
-          "peers": "1270.855290",
+          "company": "4011.359308",
+          "peers": "1293.029084",
           "sector": "194.144899",
           "format": "kmb"
         },
@@ -6847,21 +6835,21 @@
         },
         {
           "key": "div_yield",
-          "company": "0.046506",
+          "company": "0.046842",
           "peers": "0.000000",
           "sector": "0.000000",
           "format": "%.%"
         },
         {
           "key": "shareholder_yield",
-          "peers": "0.021448",
+          "peers": "0.021449",
           "sector": "0.004103",
           "format": "%.%"
         },
         {
           "key": "asset_price_return_1y",
           "company": "-0.281421",
-          "peers": "-0.174597",
+          "peers": "-0.157370",
           "sector": "-0.115131",
           "format": "%.%"
         },
@@ -7024,8 +7012,8 @@
       },
       "market_data": {
         "low": 69.65,
-        "high": 114,
-        "latest": 76
+        "high": 110.6,
+        "latest": 76.8
       },
       "analyst_target": {
         "values_range": {
@@ -7038,9 +7026,9 @@
       },
       "fair_value_models_aggregate": {
         "name": "_invpro_models",
-        "low": 70.9414,
-        "high": 136.6266,
-        "mean": 111.111115
+        "low": 70.9246,
+        "high": 136.6488,
+        "mean": 111.11111
       },
       "fair_value_models": [
         {
@@ -7070,7 +7058,7 @@
         {
           "name": "_invpro_multiples_valuation_ebit",
           "price": 111.1111,
-          "upside": 1.111,
+          "upside": 1.1111,
           "metrics": [],
           "highlights": [],
           "benchmarks": []
@@ -7110,7 +7098,7 @@
         {
           "name": "_invpro_multiples_valuation_price_sales",
           "price": 11.1111,
-          "upside": 1.111,
+          "upside": 1.1111,
           "metrics": [],
           "highlights": [],
           "benchmarks": []
@@ -7133,7 +7121,7 @@
         },
         {
           "name": "_invpro_10y_dcf_revenue_exit",
-          "price": 111.11,
+          "price": 111.1111,
           "upside": 1.1111,
           "metrics": [],
           "highlights": [],
@@ -7167,7 +7155,7 @@
       "locked": true,
       "pair_id": "1097263",
       "meta": {
-        "CacheExpiration": "2026-12-16T00:47:31Z"
+        "CacheExpiration": "2026-12-16T15:41:07Z"
       }
     },
     "financialHealthData": {},
@@ -7183,10 +7171,10 @@
           "relevance": 92.5,
           "metric": {
             "slug": "buyback_yield",
-            "value": 0.07842697,
+            "value": 0.078994535,
             "currency": "",
             "scale": 1,
-            "percentile": 0.96248
+            "percentile": 0.96266
           },
           "locked": false
         },
@@ -7199,10 +7187,10 @@
           "relevance": 65,
           "metric": {
             "slug": "fcf_yield_ltm",
-            "value": 0.15969968,
+            "value": 0.1608554,
             "currency": "",
             "scale": 1,
-            "percentile": 0.90255
+            "percentile": 0.90326
           },
           "locked": false
         },
@@ -7295,7 +7283,7 @@
         "locked": false
       },
       "pe_ltm": {
-        "value": "14.6x",
+        "value": "14.4x",
         "locked": false
       },
       "div_yield": {
@@ -7316,7 +7304,7 @@
         "pro": false,
         "raw_value": null,
         "slug": "bid_ask",
-        "value": "76.00/76.20"
+        "value": "75.65/76.80"
       },
       {
         "define": "key_stat_asset_price_previous_close",
@@ -7325,9 +7313,9 @@
         "locked": false,
         "name": "Prev. Close",
         "pro": false,
-        "raw_value": 76,
+        "raw_value": 76.8,
         "slug": "asset_price_previous_close",
-        "value": "76.00"
+        "value": "76.80"
       },
       {
         "define": "key_stat_asset_price_latest_open",
@@ -7336,9 +7324,9 @@
         "locked": false,
         "name": "Open",
         "pro": false,
-        "raw_value": 76.4,
+        "raw_value": 76.7,
         "slug": "asset_price_latest_open",
-        "value": "76.40"
+        "value": "76.70"
       },
       {
         "define": "key_stat_day_range",
@@ -7348,7 +7336,7 @@
         "pro": false,
         "raw_value": null,
         "slug": "day_range",
-        "value": "75.80 - 77.15"
+        "value": "75.25 - 76.80"
       },
       {
         "define": "key_stat_52w_range",
@@ -7358,7 +7346,7 @@
         "pro": false,
         "raw_value": null,
         "slug": "52w_range",
-        "value": "69.65 - 114.00"
+        "value": "69.65 - 110.60"
       },
       {
         "define": "key_stat_asset_volume_latest",
@@ -7367,10 +7355,10 @@
         "locked": false,
         "name": "Volume",
         "pro": false,
-        "raw_value": 23587,
+        "raw_value": 45885,
         "slug": "asset_volume_latest",
         "url": "/pro/XSAU:1830/explorer/asset_volume_latest",
-        "value": "23.59K"
+        "value": "45.89K"
       },
       {
         "define": "key_stat_volume_avg_3m",
@@ -7379,10 +7367,10 @@
         "locked": false,
         "name": "Average Vol. (3m)",
         "pro": false,
-        "raw_value": 103322.14285714286,
+        "raw_value": 102424.6875,
         "slug": "volume_avg_3m",
         "url": "/pro/XSAU:1830/explorer/volume_avg_3m",
-        "value": "103.32K"
+        "value": "102.42K"
       },
       {
         "define": "key_stat_asset_price_return_1y",
@@ -7391,10 +7379,10 @@
         "locked": false,
         "name": "1-Year Change",
         "pro": false,
-        "raw_value": -0.2814209973865957,
+        "raw_value": -0.27385700788540196,
         "slug": "asset_price_return_1y",
         "url": "/pro/XSAU:1830/explorer/asset_price_return_1y",
-        "value": "-28.1%"
+        "value": "-27.4%"
       },
       {
         "define": "key_stat_fair_value",
@@ -7427,10 +7415,10 @@
         "locked": false,
         "name": "Market Cap",
         "pro": false,
-        "raw_value": 3970000000,
+        "raw_value": 3950000000,
         "slug": "marketcap_adj",
         "url": "/pro/XSAU:1830/explorer/marketcap_adj",
-        "value": "3.97B"
+        "value": "3.95B"
       },
       {
         "define": "key_stat_shares_out",
@@ -7546,10 +7534,10 @@
         "locked": false,
         "name": "P/E Ratio",
         "pro": false,
-        "raw_value": 14.56,
+        "raw_value": 14.43,
         "slug": "pe_ltm",
         "url": "/pro/XSAU:1830/explorer/pe_ltm",
-        "value": "14.6x"
+        "value": "14.4x"
       },
       {
         "define": "key_stat_roa",
@@ -7582,7 +7570,7 @@
         "locked": false,
         "name": "Price/Book",
         "pro": false,
-        "raw_value": 3.6239266156374326,
+        "raw_value": 3.60723748040373,
         "slug": "price_to_book",
         "url": "/pro/XSAU:1830/explorer/price_to_book",
         "value": "3.6x"
@@ -7606,10 +7594,10 @@
         "locked": false,
         "name": "EV/EBITDA",
         "pro": false,
-        "raw_value": 9.058630913766153,
+        "raw_value": 9.028773770833029,
         "slug": "ev_to_ebitda_ltm",
         "url": "/pro/XSAU:1830/explorer/ev_to_ebitda_ltm",
-        "value": "9.1x"
+        "value": "9.0x"
       },
       {
         "define": "key_stat_beta",
@@ -7642,10 +7630,10 @@
         "locked": false,
         "name": "Relative Strength Index (14d)",
         "pro": false,
-        "raw_value": 33.08862767898074,
+        "raw_value": 32.63153443581032,
         "slug": "rsi_14d",
         "url": "/pro/XSAU:1830/explorer/rsi_14d",
-        "value": "33.09"
+        "value": "32.63"
       }
     ]
   },
@@ -7655,18 +7643,18 @@
         "_collection": [
           {
             "id": "32383",
-            "name": "Aaaaaaaaaaa",
-            "shortName": "Aaaaaaaaaaa",
-            "symbol": "Aaaa",
-            "last": 90.46,
+            "name": "A Aaa Aaaa Aaaaa",
+            "shortName": "A Aaa Aaaa A",
+            "symbol": "A Aa",
+            "last": 88.97,
             "lastPairDecimal": 2,
-            "high": 94.26,
-            "changeOneDayPercent": -3.33,
-            "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-            "isActualOpen": false,
+            "high": 90.3,
+            "changeOneDayPercent": -1.65,
+            "lastUpdateTime": "2026-12-16T15:32:47.000Z",
+            "isActualOpen": true,
             "exchangeId": 0,
-            "marketCap": 10100000000,
-            "peRatio": 7.960000038146973,
+            "marketCap": 9540000000,
+            "peRatio": 7.75,
             "dept": null,
             "quickRatio": null,
             "currentRatio": null,
@@ -7676,12 +7664,12 @@
             "analystPriceTargetUpside": null,
             "flagCode": "US",
             "flagName": "United States",
-            "title": "Aaaaaaaaaaa",
+            "title": "A Aaa Aaaa Aaaaa",
             "url": "#",
             "decimalPrecision": 2,
             "currencySymbol": "$",
-            "fairValue": 161.44500732421875,
-            "fairValueUpside": 78.46999764442444,
+            "fairValue": 159.47959899902344,
+            "fairValueUpside": 79.50999736785889,
             "financialHealth": "GOOD",
             "sectorId": 27,
             "locked": true,
@@ -7698,18 +7686,18 @@
           },
           {
             "id": "6448",
-            "name": "A  Aaa A Aaaaaaaa",
-            "shortName": "A  Aaa A Aaa",
-            "symbol": "A  A",
-            "last": 273,
+            "name": "A Aaa Aaaaaa  Aaaa",
+            "shortName": "A Aaa Aaaaaa",
+            "symbol": "A Aa",
+            "last": 266.57,
             "lastPairDecimal": 2,
-            "high": 279.23,
-            "changeOneDayPercent": -1.11,
-            "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-            "isActualOpen": false,
+            "high": 270.99,
+            "changeOneDayPercent": -2.36,
+            "lastUpdateTime": "2026-12-16T15:32:51.000Z",
+            "isActualOpen": true,
             "exchangeId": 0,
-            "marketCap": 72730000000,
-            "peRatio": 15.520000457763672,
+            "marketCap": 70450000000,
+            "peRatio": 15.220000267028809,
             "dept": null,
             "quickRatio": null,
             "currentRatio": null,
@@ -7719,12 +7707,12 @@
             "analystPriceTargetUpside": null,
             "flagCode": "US",
             "flagName": "United States",
-            "title": "A  Aaa A Aaaaaaaa",
+            "title": "A Aaa Aaaaaa  Aaaa",
             "url": "#",
             "decimalPrecision": 2,
             "currencySymbol": "$",
-            "fairValue": 478.98291015625,
-            "fairValueUpside": 75.44999718666077,
+            "fairValue": 474.1166076660156,
+            "fairValueUpside": 77.10000276565552,
             "financialHealth": "GREAT",
             "sectorId": 31,
             "locked": true,
@@ -7740,105 +7728,19 @@
             "epsGrowth5y": 0.1878916621208191
           },
           {
-            "id": "17195",
-            "name": "Aaaaaaaaaaaaaaaaa",
-            "shortName": "Aaaaaaaaaaaa",
-            "symbol": "Aaaa",
-            "last": 21.09,
-            "lastPairDecimal": 2,
-            "high": 21.82,
-            "changeOneDayPercent": -0.52,
-            "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-            "isActualOpen": false,
-            "exchangeId": 0,
-            "marketCap": 13980000000,
-            "peRatio": 4.480000019073486,
-            "dept": null,
-            "quickRatio": null,
-            "currentRatio": null,
-            "profitMargin": null,
-            "nextEarningsTime": null,
-            "analystRecommendation": null,
-            "analystPriceTargetUpside": null,
-            "flagCode": "US",
-            "flagName": "United States",
-            "title": "Aaaaaaaaaaaaaaaaa",
-            "url": "#",
-            "decimalPrecision": 2,
-            "currencySymbol": "$",
-            "fairValue": 36.05110168457031,
-            "fairValueUpside": 70.93999981880188,
-            "financialHealth": "GOOD",
-            "sectorId": 31,
-            "locked": true,
-            "lockedFields": [
-              "investingProName"
-            ],
-            "isCFD": false,
-            "financialCashFlowHealth": "FAIR",
-            "financialGrowthHealth": "GREAT",
-            "financialProfitabilityHealth": "GREAT",
-            "analystRatings": "NEUTRAL",
-            "evEbitda": 4.552021026611328,
-            "epsGrowth5y": 0.9640622138977051
-          },
-          {
-            "id": "6373",
-            "name": "Aaaaaa Aa",
-            "shortName": "Aaaaaa Aa",
-            "symbol": "Aaaa",
-            "last": 198.12,
-            "lastPairDecimal": 2,
-            "high": 203.9,
-            "changeOneDayPercent": -3.32,
-            "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-            "isActualOpen": false,
-            "exchangeId": 0,
-            "marketCap": 79760000000,
-            "peRatio": 10.84000015258789,
-            "dept": null,
-            "quickRatio": null,
-            "currentRatio": null,
-            "profitMargin": null,
-            "nextEarningsTime": null,
-            "analystRecommendation": null,
-            "analystPriceTargetUpside": null,
-            "flagCode": "US",
-            "flagName": "United States",
-            "title": "Aaaaaa Aa",
-            "url": "#",
-            "decimalPrecision": 2,
-            "currencySymbol": "$",
-            "fairValue": 338.5736999511719,
-            "fairValueUpside": 70.8899974822998,
-            "financialHealth": "GREAT",
-            "sectorId": 31,
-            "locked": true,
-            "lockedFields": [
-              "investingProName"
-            ],
-            "isCFD": false,
-            "financialCashFlowHealth": "GREAT",
-            "financialGrowthHealth": "GREAT",
-            "financialProfitabilityHealth": "EXCELLENT",
-            "analystRatings": "NEUTRAL",
-            "evEbitda": 7.987729072570801,
-            "epsGrowth5y": 0.1066403016448021
-          },
-          {
             "id": "8042",
-            "name": "Aaaaaaa",
-            "shortName": "Aaaaaaa",
-            "symbol": "Aaaa",
-            "last": 23.05,
+            "name": "Aa Aaaaaa",
+            "shortName": "Aa Aaaaaa",
+            "symbol": "Aa A",
+            "last": 22.87,
             "lastPairDecimal": 2,
-            "high": 23.26,
-            "changeOneDayPercent": 0.2,
-            "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-            "isActualOpen": false,
+            "high": 22.99,
+            "changeOneDayPercent": -0.78,
+            "lastUpdateTime": "2026-12-16T15:32:36.000Z",
+            "isActualOpen": true,
             "exchangeId": 0,
-            "marketCap": 11860000000,
-            "peRatio": 3.450000047683716,
+            "marketCap": 11750000000,
+            "peRatio": 3.4200000762939453,
             "dept": null,
             "quickRatio": null,
             "currentRatio": null,
@@ -7848,12 +7750,12 @@
             "analystPriceTargetUpside": null,
             "flagCode": "US",
             "flagName": "United States",
-            "title": "Aaaaaaa",
+            "title": "Aa Aaaaaa",
             "url": "#",
             "decimalPrecision": 2,
             "currencySymbol": "$",
-            "fairValue": 39.34980010986328,
-            "fairValueUpside": 70.7099974155426,
+            "fairValue": 39.355899810791016,
+            "fairValueUpside": 72.9200005531311,
             "financialHealth": "FAIR",
             "sectorId": 31,
             "locked": true,
@@ -7869,19 +7771,19 @@
             "epsGrowth5y": 2.920423746109009
           },
           {
-            "id": "41239",
-            "name": "Aaaaaaaaaaaaaaaaaaa",
-            "shortName": "Aaaaaaaaaaaa",
+            "id": "6373",
+            "name": "Aaaaaa  Aa",
+            "shortName": "Aaaaaa  Aa",
             "symbol": "Aaaa",
-            "last": 77.27,
+            "last": 197.36,
             "lastPairDecimal": 2,
-            "high": 79.27,
-            "changeOneDayPercent": -0.92,
-            "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-            "isActualOpen": false,
+            "high": 198.15,
+            "changeOneDayPercent": -0.38,
+            "lastUpdateTime": "2026-12-16T15:32:50.000Z",
+            "isActualOpen": true,
             "exchangeId": 0,
-            "marketCap": 80950000000,
-            "peRatio": 55.56999969482422,
+            "marketCap": 76790000000,
+            "peRatio": 10.800000190734863,
             "dept": null,
             "quickRatio": null,
             "currentRatio": null,
@@ -7891,40 +7793,40 @@
             "analystPriceTargetUpside": null,
             "flagCode": "US",
             "flagName": "United States",
-            "title": "Aaaaaaaaaaaaaaaaaaa",
+            "title": "Aaaaaa  Aa",
             "url": "#",
             "decimalPrecision": 2,
             "currencySymbol": "$",
-            "fairValue": 127.36540222167969,
-            "fairValueUpside": 64.82999920845032,
-            "financialHealth": "FAIR",
+            "fairValue": 338.60369873046875,
+            "fairValueUpside": 71.56999707221985,
+            "financialHealth": "GREAT",
             "sectorId": 31,
             "locked": true,
             "lockedFields": [
               "investingProName"
             ],
             "isCFD": false,
-            "financialCashFlowHealth": "GOOD",
+            "financialCashFlowHealth": "GREAT",
             "financialGrowthHealth": "GREAT",
-            "financialProfitabilityHealth": "GREAT",
-            "analystRatings": "STRONG_BUY",
-            "evEbitda": 23.327550888061523,
-            "epsGrowth5y": 1.2129460573196411
+            "financialProfitabilityHealth": "EXCELLENT",
+            "analystRatings": "NEUTRAL",
+            "evEbitda": 7.987729072570801,
+            "epsGrowth5y": 0.1066403016448021
           },
           {
             "id": "32341",
-            "name": "Aaaaaaaaaaaa A A",
-            "shortName": "Aaaaaaaaaaaa",
+            "name": "Aaaaaa  A",
+            "shortName": "Aaaaaa  A",
             "symbol": "Aaaa",
-            "last": 147.91,
+            "last": 143.7,
             "lastPairDecimal": 2,
-            "high": 153.23,
-            "changeOneDayPercent": -2.93,
-            "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-            "isActualOpen": false,
+            "high": 146,
+            "changeOneDayPercent": -2.85,
+            "lastUpdateTime": "2026-12-16T15:31:26.000Z",
+            "isActualOpen": true,
             "exchangeId": 0,
-            "marketCap": 7770000000,
-            "peRatio": 18.6299991607666,
+            "marketCap": 7340000000,
+            "peRatio": 18.059999465942383,
             "dept": null,
             "quickRatio": null,
             "currentRatio": null,
@@ -7934,12 +7836,12 @@
             "analystPriceTargetUpside": null,
             "flagCode": "US",
             "flagName": "United States",
-            "title": "Aaaaaaaaaaaa A A",
+            "title": "Aaaaaa  A",
             "url": "#",
             "decimalPrecision": 2,
             "currencySymbol": "$",
-            "fairValue": 242.76429748535156,
-            "fairValueUpside": 64.13000226020813,
+            "fairValue": 242.79150390625,
+            "fairValueUpside": 68.18000078201294,
             "financialHealth": "GOOD",
             "sectorId": 31,
             "locked": true,
@@ -7955,19 +7857,19 @@
             "epsGrowth5y": 0.04152849689126015
           },
           {
-            "id": "39135",
-            "name": "Aaaaaa Aaaaa Aaaa",
-            "shortName": "Aaaaaa Aaaaa",
+            "id": "41239",
+            "name": "Aaaaa",
+            "shortName": "Aaaaa",
             "symbol": "Aaaa",
-            "last": 168.97,
+            "last": 75.1,
             "lastPairDecimal": 2,
-            "high": 177.4,
-            "changeOneDayPercent": -4.01,
-            "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-            "isActualOpen": false,
+            "high": 77.09,
+            "changeOneDayPercent": -2.81,
+            "lastUpdateTime": "2026-12-16T15:32:50.000Z",
+            "isActualOpen": true,
             "exchangeId": 0,
-            "marketCap": 11100000000,
-            "peRatio": 12.0600004196167,
+            "marketCap": 78650000000,
+            "peRatio": 54.459999084472656,
             "dept": null,
             "quickRatio": null,
             "currentRatio": null,
@@ -7977,13 +7879,13 @@
             "analystPriceTargetUpside": null,
             "flagCode": "US",
             "flagName": "United States",
-            "title": "Aaaaaa Aaaaa Aaaa",
+            "title": "Aaaaa",
             "url": "#",
             "decimalPrecision": 2,
             "currencySymbol": "$",
-            "fairValue": 270.9681091308594,
-            "fairValueUpside": 60.360002517700195,
-            "financialHealth": "GOOD",
+            "fairValue": 127.38240051269531,
+            "fairValueUpside": 68.01000237464905,
+            "financialHealth": "FAIR",
             "sectorId": 31,
             "locked": true,
             "lockedFields": [
@@ -7991,26 +7893,26 @@
             ],
             "isCFD": false,
             "financialCashFlowHealth": "GOOD",
-            "financialGrowthHealth": "FAIR",
-            "financialProfitabilityHealth": "EXCELLENT",
-            "analystRatings": "NEUTRAL",
-            "evEbitda": 9.128592491149902,
-            "epsGrowth5y": 0.2756322920322418
+            "financialGrowthHealth": "GREAT",
+            "financialProfitabilityHealth": "GREAT",
+            "analystRatings": "STRONG_BUY",
+            "evEbitda": 23.327550888061523,
+            "epsGrowth5y": 1.2129460573196411
           },
           {
             "id": "8294",
-            "name": "A Aa A Aaaa",
-            "shortName": "A Aa A Aaaa",
-            "symbol": "A Aa",
-            "last": 161.1,
+            "name": "Aa Aaaaaaaaaa",
+            "shortName": "Aa Aaaaaaaaa",
+            "symbol": "Aa A",
+            "last": 154.57,
             "lastPairDecimal": 2,
-            "high": 165.71,
-            "changeOneDayPercent": -2.07,
-            "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-            "isActualOpen": false,
+            "high": 159.94,
+            "changeOneDayPercent": -4.05,
+            "lastUpdateTime": "2026-12-16T15:32:50.000Z",
+            "isActualOpen": true,
             "exchangeId": 0,
-            "marketCap": 130940000000,
-            "peRatio": 14.449999809265137,
+            "marketCap": 124060000000,
+            "peRatio": 13.970000267028809,
             "dept": null,
             "quickRatio": null,
             "currentRatio": null,
@@ -8020,12 +7922,12 @@
             "analystPriceTargetUpside": null,
             "flagCode": "US",
             "flagName": "United States",
-            "title": "A Aa A Aaaa",
+            "title": "Aa Aaaaaaaaaa",
             "url": "#",
             "decimalPrecision": 2,
             "currencySymbol": "$",
             "fairValue": 257.92529296875,
-            "fairValueUpside": 60.100001096725464,
+            "fairValueUpside": 65.53000211715698,
             "financialHealth": "GOOD",
             "sectorId": 31,
             "locked": true,
@@ -8041,19 +7943,19 @@
             "epsGrowth5y": 2.261925458908081
           },
           {
-            "id": "32381",
-            "name": "Aaaaa A Aaaaa",
-            "shortName": "Aaaaa A Aaaa",
+            "id": "17195",
+            "name": "Aaaaaaa",
+            "shortName": "Aaaaaaa",
             "symbol": "Aaaa",
-            "last": 73,
+            "last": 22.27,
             "lastPairDecimal": 2,
-            "high": 76.71,
-            "changeOneDayPercent": -4.02,
-            "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-            "isActualOpen": false,
+            "high": 22.56,
+            "changeOneDayPercent": 5.6,
+            "lastUpdateTime": "2026-12-16T15:32:49.000Z",
+            "isActualOpen": true,
             "exchangeId": 0,
-            "marketCap": 10150000000,
-            "peRatio": 9.6899995803833,
+            "marketCap": 14830000000,
+            "peRatio": 4.730000019073486,
             "dept": null,
             "quickRatio": null,
             "currentRatio": null,
@@ -8063,25 +7965,111 @@
             "analystPriceTargetUpside": null,
             "flagCode": "US",
             "flagName": "United States",
-            "title": "Aaaaa A Aaaaa",
+            "title": "Aaaaaaa",
             "url": "#",
             "decimalPrecision": 2,
             "currencySymbol": "$",
-            "fairValue": 116.1698989868164,
-            "fairValueUpside": 59.140002727508545,
-            "financialHealth": "GREAT",
-            "sectorId": 27,
+            "fairValue": 36.05110168457031,
+            "fairValueUpside": 61.29999756813049,
+            "financialHealth": "GOOD",
+            "sectorId": 31,
             "locked": true,
             "lockedFields": [
               "investingProName"
             ],
             "isCFD": false,
-            "financialCashFlowHealth": "EXCELLENT",
+            "financialCashFlowHealth": "FAIR",
             "financialGrowthHealth": "GREAT",
+            "financialProfitabilityHealth": "GREAT",
+            "analystRatings": "NEUTRAL",
+            "evEbitda": 4.552021026611328,
+            "epsGrowth5y": 0.9640622138977051
+          },
+          {
+            "id": "15828",
+            "name": "Aaaa A",
+            "shortName": "Aaaa A",
+            "symbol": "Aaaa",
+            "last": 29.33,
+            "lastPairDecimal": 2,
+            "high": 29.78,
+            "changeOneDayPercent": -2.54,
+            "lastUpdateTime": "2026-12-16T15:32:24.000Z",
+            "isActualOpen": true,
+            "exchangeId": 0,
+            "marketCap": 11890000000,
+            "peRatio": 69.3499984741211,
+            "dept": null,
+            "quickRatio": null,
+            "currentRatio": null,
+            "profitMargin": null,
+            "nextEarningsTime": null,
+            "analystRecommendation": null,
+            "analystPriceTargetUpside": null,
+            "flagCode": "US",
+            "flagName": "United States",
+            "title": "Aaaa A",
+            "url": "#",
+            "decimalPrecision": 2,
+            "currencySymbol": "$",
+            "fairValue": 47.276798248291016,
+            "fairValueUpside": 61.18999719619751,
+            "financialHealth": "FAIR",
+            "sectorId": 31,
+            "locked": true,
+            "lockedFields": [
+              "investingProName"
+            ],
+            "isCFD": false,
+            "financialCashFlowHealth": "GREAT",
+            "financialGrowthHealth": "GOOD",
+            "financialProfitabilityHealth": "FAIR",
+            "analystRatings": "BUY",
+            "evEbitda": 24.726076126098633,
+            "epsGrowth5y": 0.202454075217247
+          },
+          {
+            "id": "39135",
+            "name": "Aaa Aa Aaaaaa",
+            "shortName": "Aaa Aa Aaaaa",
+            "symbol": "Aaa ",
+            "last": 164.33,
+            "lastPairDecimal": 2,
+            "high": 166.78,
+            "changeOneDayPercent": -2.75,
+            "lastUpdateTime": "2026-12-16T15:31:13.000Z",
+            "isActualOpen": true,
+            "exchangeId": 0,
+            "marketCap": 10380000000,
+            "peRatio": 11.739999771118164,
+            "dept": null,
+            "quickRatio": null,
+            "currentRatio": null,
+            "profitMargin": null,
+            "nextEarningsTime": null,
+            "analystRecommendation": null,
+            "analystPriceTargetUpside": null,
+            "flagCode": "US",
+            "flagName": "United States",
+            "title": "Aaa Aa Aaaaaa",
+            "url": "#",
+            "decimalPrecision": 2,
+            "currencySymbol": "$",
+            "fairValue": 265.3844909667969,
+            "fairValueUpside": 61.07000112533569,
+            "financialHealth": "GOOD",
+            "sectorId": 31,
+            "locked": true,
+            "lockedFields": [
+              "investingProName"
+            ],
+            "isCFD": false,
+            "financialCashFlowHealth": "GOOD",
+            "financialGrowthHealth": "FAIR",
             "financialProfitabilityHealth": "EXCELLENT",
             "analystRatings": "NEUTRAL",
-            "evEbitda": 6.790978908538818,
-            "epsGrowth5y": 0.2557885944843292
+            "evEbitda": 9.128592491149902,
+            "epsGrowth5y": 0.2756322920322418
           }
         ]
       },
@@ -8089,18 +8077,18 @@
         "_collection": [
           {
             "id": "1131557",
-            "name": "Aaaaaa Aaaaaa",
-            "shortName": "Aaaaaa Aaaaa",
-            "symbol": "Aaaa",
-            "last": 231.75,
+            "name": "A Aa Aaa A",
+            "shortName": "A Aa Aaa A",
+            "symbol": "A Aa",
+            "last": 234.42,
             "lastPairDecimal": 2,
-            "high": 237.25,
-            "changeOneDayPercent": 1.94,
-            "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-            "isActualOpen": false,
+            "high": 238.93,
+            "changeOneDayPercent": 1.15,
+            "lastUpdateTime": "2026-12-16T15:32:40.000Z",
+            "isActualOpen": true,
             "exchangeId": 0,
-            "marketCap": 234300000000,
-            "peRatio": 2475.969970703125,
+            "marketCap": 243660000000,
+            "peRatio": 2484.830078125,
             "dept": null,
             "quickRatio": null,
             "currentRatio": null,
@@ -8110,12 +8098,12 @@
             "analystPriceTargetUpside": null,
             "flagCode": "US",
             "flagName": "United States",
-            "title": "Aaaaaa Aaaaaa",
+            "title": "A Aa Aaa A",
             "url": "#",
             "decimalPrecision": 2,
             "currencySymbol": "$",
-            "fairValue": 139.07470703125,
-            "fairValueUpside": -39.98999893665314,
+            "fairValue": 132.0749053955078,
+            "fairValueUpside": -43.8400000333786,
             "financialHealth": "GOOD",
             "sectorId": 31,
             "locked": true,
@@ -8131,62 +8119,19 @@
             "epsGrowth5y": 0.060799259692430496
           },
           {
-            "id": "13994",
-            "name": "Aaaaaaaa",
-            "shortName": "Aaaaaaaa",
-            "symbol": "Aaaa",
-            "last": 366.18,
-            "lastPairDecimal": 2,
-            "high": 379.02,
-            "changeOneDayPercent": 1,
-            "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-            "isActualOpen": false,
-            "exchangeId": 0,
-            "marketCap": 1430000000000,
-            "peRatio": 402.989990234375,
-            "dept": null,
-            "quickRatio": null,
-            "currentRatio": null,
-            "profitMargin": null,
-            "nextEarningsTime": null,
-            "analystRecommendation": null,
-            "analystPriceTargetUpside": null,
-            "flagCode": "US",
-            "flagName": "United States",
-            "title": "Aaaaaaaa",
-            "url": "#",
-            "decimalPrecision": 2,
-            "currencySymbol": "$",
-            "fairValue": 225.54420471191406,
-            "fairValueUpside": -38.40999901294708,
-            "financialHealth": "FAIR",
-            "sectorId": 27,
-            "locked": true,
-            "lockedFields": [
-              "investingProName"
-            ],
-            "isCFD": false,
-            "financialCashFlowHealth": "GREAT",
-            "financialGrowthHealth": "FAIR",
-            "financialProfitabilityHealth": "FAIR",
-            "analystRatings": "BUY",
-            "evEbitda": 132.16488647460938,
-            "epsGrowth5y": 0.8673920035362244
-          },
-          {
             "id": "41268",
-            "name": "Aaaaa A",
-            "shortName": "Aaaaa A",
+            "name": "Aaaaaaaaaaaaaaa",
+            "shortName": "Aaaaaaaaaaaa",
             "symbol": "Aaaa",
-            "last": 439.64,
+            "last": 454.39,
             "lastPairDecimal": 2,
-            "high": 448.12,
-            "changeOneDayPercent": 2.21,
-            "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-            "isActualOpen": false,
+            "high": 459.26,
+            "changeOneDayPercent": 3.36,
+            "lastUpdateTime": "2026-12-16T15:32:51.000Z",
+            "isActualOpen": true,
             "exchangeId": 0,
-            "marketCap": 353140000000,
-            "peRatio": 781.0900268554688,
+            "marketCap": 373780000000,
+            "peRatio": 807.3400268554688,
             "dept": null,
             "quickRatio": null,
             "currentRatio": null,
@@ -8196,12 +8141,12 @@
             "analystPriceTargetUpside": null,
             "flagCode": "US",
             "flagName": "United States",
-            "title": "Aaaaa A",
+            "title": "Aaaaaaaaaaaaaaa",
             "url": "#",
             "decimalPrecision": 2,
             "currencySymbol": "$",
-            "fairValue": 279.72650146484375,
-            "fairValueUpside": -36.37000024318695,
+            "fairValue": 279.7571105957031,
+            "fairValueUpside": -38.55000138282776,
             "financialHealth": "GOOD",
             "sectorId": 31,
             "locked": true,
@@ -8217,19 +8162,19 @@
             "epsGrowth5y": 4.122361183166504
           },
           {
-            "id": "1169889",
-            "name": "A Aaaa",
-            "shortName": "A Aaaa",
-            "symbol": "A Aa",
-            "last": 57.02,
+            "id": "13994",
+            "name": "Aaaaaaaa Aaaaaaaaaa",
+            "shortName": "Aaaaaaaa Aaa",
+            "symbol": "Aaaa",
+            "last": 364.1,
             "lastPairDecimal": 2,
-            "high": 60.72,
-            "changeOneDayPercent": 0.18,
-            "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-            "isActualOpen": false,
+            "high": 371.61,
+            "changeOneDayPercent": -0.57,
+            "lastUpdateTime": "2026-12-16T15:32:49.000Z",
+            "isActualOpen": true,
             "exchangeId": 0,
-            "marketCap": 35970000000,
-            "peRatio": -155.52999877929688,
+            "marketCap": 1440000000000,
+            "peRatio": 401.54998779296875,
             "dept": null,
             "quickRatio": null,
             "currentRatio": null,
@@ -8239,83 +8184,40 @@
             "analystPriceTargetUpside": null,
             "flagCode": "US",
             "flagName": "United States",
-            "title": "A Aaaa",
+            "title": "Aaaaaaaa Aaaaaaaaaa",
             "url": "#",
             "decimalPrecision": 2,
             "currencySymbol": "$",
-            "fairValue": 36.37419891357422,
-            "fairValueUpside": -36.21000051498413,
+            "fairValue": 225.54420471191406,
+            "fairValueUpside": -38.15000057220459,
             "financialHealth": "FAIR",
-            "sectorId": 26,
+            "sectorId": 27,
             "locked": true,
             "lockedFields": [
               "investingProName"
             ],
             "isCFD": false,
-            "financialCashFlowHealth": "FAIR",
-            "financialGrowthHealth": "GOOD",
-            "financialProfitabilityHealth": "WEAK",
-            "analystRatings": "BUY",
-            "evEbitda": -178.6114501953125,
-            "epsGrowth5y": 0.07435610145330429
-          },
-          {
-            "id": "1114321",
-            "name": "A Aaaa Aaa",
-            "shortName": "A Aaaa Aaa",
-            "symbol": "A Aa",
-            "last": 218.63,
-            "lastPairDecimal": 2,
-            "high": 233.43,
-            "changeOneDayPercent": -3.76,
-            "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-            "isActualOpen": false,
-            "exchangeId": 0,
-            "marketCap": 91920000000,
-            "peRatio": -31.15999984741211,
-            "dept": null,
-            "quickRatio": null,
-            "currentRatio": null,
-            "profitMargin": null,
-            "nextEarningsTime": null,
-            "analystRecommendation": null,
-            "analystPriceTargetUpside": null,
-            "flagCode": "US",
-            "flagName": "United States",
-            "title": "A Aaaa Aaa",
-            "url": "#",
-            "decimalPrecision": 2,
-            "currencySymbol": "$",
-            "fairValue": 144.7292938232422,
-            "fairValueUpside": -33.799999952316284,
-            "financialHealth": "GOOD",
-            "sectorId": 30,
-            "locked": true,
-            "lockedFields": [
-              "investingProName"
-            ],
-            "isCFD": false,
-            "financialCashFlowHealth": "FAIR",
+            "financialCashFlowHealth": "GREAT",
             "financialGrowthHealth": "FAIR",
             "financialProfitabilityHealth": "FAIR",
-            "analystRatings": "NEUTRAL",
-            "evEbitda": -51.252628326416016,
-            "epsGrowth5y": 1.4552617073059082
+            "analystRatings": "BUY",
+            "evEbitda": 132.16488647460938,
+            "epsGrowth5y": 0.8673920035362244
           },
           {
             "id": "13852",
-            "name": "Aaaa Aaa",
-            "shortName": "Aaaa Aaa",
-            "symbol": "Aaaa",
-            "last": 105.58,
+            "name": "Aa Aaaaaaaaaaa A Aaa",
+            "shortName": "Aa Aaaaaaaaa",
+            "symbol": "Aa A",
+            "last": 108.12,
             "lastPairDecimal": 2,
-            "high": 106.17,
-            "changeOneDayPercent": 4.62,
-            "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-            "isActualOpen": false,
+            "high": 108.68,
+            "changeOneDayPercent": 2.41,
+            "lastUpdateTime": "2026-12-16T15:32:32.000Z",
+            "isActualOpen": true,
             "exchangeId": 0,
-            "marketCap": 30350000000,
-            "peRatio": 68.5,
+            "marketCap": 32230000000,
+            "peRatio": 70.68000030517578,
             "dept": null,
             "quickRatio": null,
             "currentRatio": null,
@@ -8325,12 +8227,12 @@
             "analystPriceTargetUpside": null,
             "flagCode": "US",
             "flagName": "United States",
-            "title": "Aaaa Aaa",
+            "title": "Aa Aaaaaaaaaaa A Aaa",
             "url": "#",
             "decimalPrecision": 2,
             "currencySymbol": "$",
             "fairValue": 70.60199737548828,
-            "fairValueUpside": -33.12999904155731,
+            "fairValueUpside": -34.72000062465668,
             "financialHealth": "GOOD",
             "sectorId": 33,
             "locked": true,
@@ -8346,19 +8248,19 @@
             "epsGrowth5y": 0.44636639952659607
           },
           {
-            "id": "261",
-            "name": "Aaaaa Aaaaaaaaaaaaaa",
-            "shortName": "Aaaaa Aaaaaa",
-            "symbol": "Aaaa",
-            "last": 612.11,
+            "id": "1114321",
+            "name": "A Aa",
+            "shortName": "A Aa",
+            "symbol": "A Aa",
+            "last": 215.17,
             "lastPairDecimal": 2,
-            "high": 630.28,
-            "changeOneDayPercent": -2.24,
-            "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-            "isActualOpen": false,
+            "high": 221.5,
+            "changeOneDayPercent": -1.58,
+            "lastUpdateTime": "2026-12-16T15:32:46.000Z",
+            "isActualOpen": true,
             "exchangeId": 0,
-            "marketCap": 168820000000,
-            "peRatio": 34.06999969482422,
+            "marketCap": 86520000000,
+            "peRatio": -30.43000030517578,
             "dept": null,
             "quickRatio": null,
             "currentRatio": null,
@@ -8368,12 +8270,55 @@
             "analystPriceTargetUpside": null,
             "flagCode": "US",
             "flagName": "United States",
-            "title": "Aaaaa Aaaaaaaaaaaaaa",
+            "title": "A Aa",
+            "url": "#",
+            "decimalPrecision": 2,
+            "currencySymbol": "$",
+            "fairValue": 144.75070190429688,
+            "fairValueUpside": -32.5300008058548,
+            "financialHealth": "GOOD",
+            "sectorId": 30,
+            "locked": true,
+            "lockedFields": [
+              "investingProName"
+            ],
+            "isCFD": false,
+            "financialCashFlowHealth": "FAIR",
+            "financialGrowthHealth": "FAIR",
+            "financialProfitabilityHealth": "FAIR",
+            "analystRatings": "NEUTRAL",
+            "evEbitda": -51.252628326416016,
+            "epsGrowth5y": 1.4552617073059082
+          },
+          {
+            "id": "261",
+            "name": "Aaa Aaaaa Aaa",
+            "shortName": "Aaa Aaaaa Aa",
+            "symbol": "Aaa ",
+            "last": 605.85,
+            "lastPairDecimal": 2,
+            "high": 613.57,
+            "changeOneDayPercent": -1.02,
+            "lastUpdateTime": "2026-12-16T15:32:50.000Z",
+            "isActualOpen": true,
+            "exchangeId": 0,
+            "marketCap": 163410000000,
+            "peRatio": 33.72999954223633,
+            "dept": null,
+            "quickRatio": null,
+            "currentRatio": null,
+            "profitMargin": null,
+            "nextEarningsTime": null,
+            "analystRecommendation": null,
+            "analystPriceTargetUpside": null,
+            "flagCode": "US",
+            "flagName": "United States",
+            "title": "Aaa Aaaaa Aaa",
             "url": "#",
             "decimalPrecision": 2,
             "currencySymbol": "$",
             "fairValue": 412.6868896484375,
-            "fairValueUpside": -32.580000162124634,
+            "fairValueUpside": -31.81000053882599,
             "financialHealth": "FAIR",
             "sectorId": 26,
             "locked": true,
@@ -8389,19 +8334,19 @@
             "epsGrowth5y": 0.08934036642313004
           },
           {
-            "id": "13848",
-            "name": "A Aaaaaaaaaa",
-            "shortName": "A Aaaaaaaaaa",
-            "symbol": "A Aa",
-            "last": 251.38,
+            "id": "1169889",
+            "name": "Aa Aaaaaaaaaaaa",
+            "shortName": "Aa Aaaaaaaaa",
+            "symbol": "Aa A",
+            "last": 51.53,
             "lastPairDecimal": 2,
-            "high": 258.29,
-            "changeOneDayPercent": -0.97,
-            "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-            "isActualOpen": false,
+            "high": 56.62,
+            "changeOneDayPercent": -9.64,
+            "lastUpdateTime": "2026-12-16T15:32:51.000Z",
+            "isActualOpen": true,
             "exchangeId": 0,
-            "marketCap": 186210000000,
-            "peRatio": 108.86000061035156,
+            "marketCap": 33080000000,
+            "peRatio": -146.91000366210938,
             "dept": null,
             "quickRatio": null,
             "currentRatio": null,
@@ -8411,12 +8356,55 @@
             "analystPriceTargetUpside": null,
             "flagCode": "US",
             "flagName": "United States",
-            "title": "A Aaaaaaaaaa",
+            "title": "Aa Aaaaaaaaaaaa",
             "url": "#",
             "decimalPrecision": 2,
             "currencySymbol": "$",
-            "fairValue": 180.94960021972656,
-            "fairValueUpside": -28.020000457763672,
+            "fairValue": 36.378299713134766,
+            "fairValueUpside": -30.59999942779541,
+            "financialHealth": "FAIR",
+            "sectorId": 26,
+            "locked": true,
+            "lockedFields": [
+              "investingProName"
+            ],
+            "isCFD": false,
+            "financialCashFlowHealth": "FAIR",
+            "financialGrowthHealth": "GOOD",
+            "financialProfitabilityHealth": "WEAK",
+            "analystRatings": "BUY",
+            "evEbitda": -178.6114501953125,
+            "epsGrowth5y": 0.07435610145330429
+          },
+          {
+            "id": "13848",
+            "name": "Aaaaaaaaaaaaaaaaa",
+            "shortName": "Aaaaaaaaaaaa",
+            "symbol": "Aaaa",
+            "last": 249.71,
+            "lastPairDecimal": 2,
+            "high": 251.6,
+            "changeOneDayPercent": -0.67,
+            "lastUpdateTime": "2026-12-16T15:32:51.000Z",
+            "isActualOpen": true,
+            "exchangeId": 0,
+            "marketCap": 184140000000,
+            "peRatio": 108.2300033569336,
+            "dept": null,
+            "quickRatio": null,
+            "currentRatio": null,
+            "profitMargin": null,
+            "nextEarningsTime": null,
+            "analystRecommendation": null,
+            "analystPriceTargetUpside": null,
+            "flagCode": "US",
+            "flagName": "United States",
+            "title": "Aaaaaaaaaaaaaaaaa",
+            "url": "#",
+            "decimalPrecision": 2,
+            "currencySymbol": "$",
+            "fairValue": 180.95509338378906,
+            "fairValueUpside": -27.889999747276306,
             "financialHealth": "GOOD",
             "sectorId": 33,
             "locked": true,
@@ -8433,18 +8421,18 @@
           },
           {
             "id": "13067",
-            "name": "Aaa Aaaaaaaaaaaaaaa",
+            "name": "Aaa Aaaaaaaaaa",
             "shortName": "Aaa Aaaaaaaa",
             "symbol": "Aaa ",
-            "last": 1020.18,
+            "last": 1026.23,
             "lastPairDecimal": 2,
-            "high": 1025.95,
-            "changeOneDayPercent": 4.27,
-            "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-            "isActualOpen": false,
+            "high": 1031.99,
+            "changeOneDayPercent": 0.59,
+            "lastUpdateTime": "2026-12-16T15:32:46.000Z",
+            "isActualOpen": true,
             "exchangeId": 0,
-            "marketCap": 96850000000,
-            "peRatio": 61.45000076293945,
+            "marketCap": 101490000000,
+            "peRatio": 61.59000015258789,
             "dept": null,
             "quickRatio": null,
             "currentRatio": null,
@@ -8454,12 +8442,12 @@
             "analystPriceTargetUpside": null,
             "flagCode": "US",
             "flagName": "United States",
-            "title": "Aaa Aaaaaaaaaaaaaaa",
+            "title": "Aaa Aaaaaaaaaa",
             "url": "#",
             "decimalPrecision": 2,
             "currencySymbol": "$",
-            "fairValue": 754.585205078125,
-            "fairValueUpside": -26.030001044273376,
+            "fairValue": 754.611572265625,
+            "fairValueUpside": -26.480001211166382,
             "financialHealth": "GOOD",
             "sectorId": 33,
             "locked": true,
@@ -8475,19 +8463,19 @@
             "epsGrowth5y": 0.3121883273124695
           },
           {
-            "id": "20299",
-            "name": "Aaa   Aaaaaaaaa",
-            "shortName": "Aaa   Aaaaaa",
+            "id": "20486",
+            "name": "Aaa Aaaa",
+            "shortName": "Aaa Aaaa",
             "symbol": "Aaa ",
-            "last": 546.62,
+            "last": 167.39,
             "lastPairDecimal": 2,
-            "high": 563.36,
-            "changeOneDayPercent": -2.39,
-            "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-            "isActualOpen": false,
+            "high": 168.29,
+            "changeOneDayPercent": 1.57,
+            "lastUpdateTime": "2026-12-16T15:32:26.000Z",
+            "isActualOpen": true,
             "exchangeId": 0,
-            "marketCap": 39830000000,
-            "peRatio": 41.040000915527344,
+            "marketCap": 64520000000,
+            "peRatio": 70.12000274658203,
             "dept": null,
             "quickRatio": null,
             "currentRatio": null,
@@ -8497,25 +8485,25 @@
             "analystPriceTargetUpside": null,
             "flagCode": "US",
             "flagName": "United States",
-            "title": "Aaa   Aaaaaaaaa",
+            "title": "Aaa Aaaa",
             "url": "#",
             "decimalPrecision": 2,
             "currencySymbol": "$",
-            "fairValue": 426.939208984375,
-            "fairValueUpside": -21.889999508857727,
+            "fairValue": 130.6593017578125,
+            "fairValueUpside": -22.110000252723694,
             "financialHealth": "GOOD",
-            "sectorId": 25,
+            "sectorId": 33,
             "locked": true,
             "lockedFields": [
               "investingProName"
             ],
             "isCFD": false,
-            "financialCashFlowHealth": "GOOD",
-            "financialGrowthHealth": "FAIR",
-            "financialProfitabilityHealth": "GREAT",
-            "analystRatings": "BUY",
-            "evEbitda": 23.760408401489258,
-            "epsGrowth5y": 0.15867741405963898
+            "financialCashFlowHealth": "GREAT",
+            "financialGrowthHealth": "GREAT",
+            "financialProfitabilityHealth": "FAIR",
+            "analystRatings": "STRONG_BUY",
+            "evEbitda": 23.945528030395508,
+            "epsGrowth5y": 0.8021952509880066
           }
         ]
       }
@@ -8565,7 +8553,7 @@
         "translated_label": "15 Minutes"
       },
       "30m": {
-        "as_of": "2026-12-15T13:00:35.351Z",
+        "as_of": "2026-12-16T12:30:35.333Z",
         "define": "_technical_interval_30_min",
         "interval": "pt30m",
         "locked": false,
@@ -8589,9 +8577,9 @@
         },
         "technical_indicators": {
           "buy_count": 0,
-          "neutral_count": 1,
-          "overbought_count": 0,
-          "oversold_count": 2,
+          "neutral_count": 2,
+          "overbought_count": 1,
+          "oversold_count": 0,
           "sell_count": 8,
           "verdict": {
             "define": "_technical_strong_sell",
@@ -8602,7 +8590,7 @@
         "translated_label": "30 Minutes"
       },
       "1h": {
-        "as_of": "2026-12-15T13:30:35.368Z",
+        "as_of": "2026-12-16T12:30:35.333Z",
         "define": "_technical_interval_1_hour",
         "interval": "pt1h",
         "locked": false,
@@ -8625,11 +8613,11 @@
           }
         },
         "technical_indicators": {
-          "buy_count": 0,
+          "buy_count": 1,
           "neutral_count": 0,
           "overbought_count": 0,
-          "oversold_count": 3,
-          "sell_count": 8,
+          "oversold_count": 0,
+          "sell_count": 10,
           "verdict": {
             "define": "_technical_strong_sell",
             "score": -2,
@@ -8639,7 +8627,7 @@
         "translated_label": "Hourly"
       },
       "5h": {
-        "as_of": "2026-12-15T17:30:35.372Z",
+        "as_of": "2026-12-16T13:31:35.323Z",
         "define": "_technical_interval_5_hours",
         "interval": "pt5h",
         "locked": false,
@@ -8676,7 +8664,7 @@
         "translated_label": "5 Hours"
       },
       "1d": {
-        "as_of": "2026-12-16T00:32:35.296Z",
+        "as_of": "2026-12-16T14:48:35.229Z",
         "define": "_technical_interval_1_day",
         "interval": "p1d",
         "locked": false,
@@ -8702,8 +8690,8 @@
           "buy_count": 0,
           "neutral_count": 1,
           "overbought_count": 0,
-          "oversold_count": 3,
-          "sell_count": 7,
+          "oversold_count": 2,
+          "sell_count": 8,
           "verdict": {
             "define": "_technical_strong_sell",
             "score": -2,
@@ -8713,7 +8701,7 @@
         "translated_label": "Daily"
       },
       "1w": {
-        "as_of": "2026-12-15T12:12:35.229Z",
+        "as_of": "2026-12-16T14:48:35.229Z",
         "define": "_technical_interval_1_week",
         "interval": "p1w",
         "locked": false,
@@ -8737,10 +8725,10 @@
         },
         "technical_indicators": {
           "buy_count": 1,
-          "neutral_count": 1,
+          "neutral_count": 2,
           "overbought_count": 0,
           "oversold_count": 0,
-          "sell_count": 9,
+          "sell_count": 8,
           "verdict": {
             "define": "_technical_strong_sell",
             "score": -2,
@@ -8750,7 +8738,7 @@
         "translated_label": "Weekly"
       },
       "1mo": {
-        "as_of": "2026-12-15T12:12:35.229Z",
+        "as_of": "2026-12-16T14:48:35.229Z",
         "define": "_technical_interval_1_month",
         "interval": "p1m",
         "locked": false,
@@ -8833,9 +8821,9 @@
         "shortname_translated": "Aldrees",
         "change_percentage_decimal_precision": "2",
         "current_price_precision": "2",
-        "current_price": 108.2,
-        "daily_change": -2.3,
-        "daily_change_pct": -2.08
+        "current_price": 104.5,
+        "daily_change": -3.7,
+        "daily_change_pct": -3.42
       },
       {
         "symbol": "2230",
@@ -8844,9 +8832,9 @@
         "shortname_translated": "Saudi chemical",
         "change_percentage_decimal_precision": "2",
         "current_price_precision": "2",
-        "current_price": 5.95,
-        "daily_change": 0,
-        "daily_change_pct": 0
+        "current_price": 5.91,
+        "daily_change": -0.04,
+        "daily_change_pct": -0.67
       },
       {
         "symbol": "1111",
@@ -8855,9 +8843,9 @@
         "shortname_translated": "Saudi Tadawul",
         "change_percentage_decimal_precision": "2",
         "current_price_precision": "2",
-        "current_price": 102,
-        "daily_change": -2,
-        "daily_change_pct": -1.92
+        "current_price": 100.4,
+        "daily_change": -1.6,
+        "daily_change_pct": -1.57
       },
       {
         "symbol": "2083",
@@ -8866,9 +8854,9 @@
         "shortname_translated": "Power and Water Utility",
         "change_percentage_decimal_precision": "2",
         "current_price_precision": "2",
-        "current_price": 47.68,
-        "daily_change": -0.1,
-        "daily_change_pct": -0.21
+        "current_price": 46.94,
+        "daily_change": -0.74,
+        "daily_change_pct": -1.55
       },
       {
         "symbol": "2270",
@@ -8877,9 +8865,9 @@
         "shortname_translated": "SADAFCO",
         "change_percentage_decimal_precision": "2",
         "current_price_precision": "2",
-        "current_price": 192.8,
-        "daily_change": 3.2,
-        "daily_change_pct": 1.69
+        "current_price": 189.5,
+        "daily_change": -3.3,
+        "daily_change_pct": -1.71
       },
       {
         "symbol": "4030",
@@ -8888,9 +8876,9 @@
         "shortname_translated": "Bahri",
         "change_percentage_decimal_precision": "2",
         "current_price_precision": "2",
-        "current_price": 35.42,
-        "daily_change": -0.5,
-        "daily_change_pct": -1.39
+        "current_price": 34.6,
+        "daily_change": -0.82,
+        "daily_change_pct": -2.32
       },
       {
         "symbol": "6015",
@@ -8899,9 +8887,9 @@
         "shortname_translated": "Americana Restaurants",
         "change_percentage_decimal_precision": "2",
         "current_price_precision": "2",
-        "current_price": 2.7,
-        "daily_change": -0.02,
-        "daily_change_pct": -0.74
+        "current_price": 2.63,
+        "daily_change": -0.07,
+        "daily_change_pct": -2.59
       },
       {
         "symbol": "4164",
@@ -8910,9 +8898,9 @@
         "shortname_translated": "Nahdi Medical",
         "change_percentage_decimal_precision": "2",
         "current_price_precision": "2",
-        "current_price": 87.55,
-        "daily_change": -0.45,
-        "daily_change_pct": -0.51
+        "current_price": 85.2,
+        "daily_change": -2.35,
+        "daily_change_pct": -2.68
       },
       {
         "symbol": "2080",
@@ -8921,9 +8909,9 @@
         "shortname_translated": "Gasco Holding",
         "change_percentage_decimal_precision": "2",
         "current_price_precision": "2",
-        "current_price": 61.5,
-        "daily_change": -1,
-        "daily_change_pct": -1.6
+        "current_price": 61,
+        "daily_change": -0.5,
+        "daily_change_pct": -0.81
       },
       {
         "symbol": "4031",
@@ -8932,9 +8920,9 @@
         "shortname_translated": "Saudi Ground Services Co",
         "change_percentage_decimal_precision": "2",
         "current_price_precision": "2",
-        "current_price": 19.57,
-        "daily_change": 0.17,
-        "daily_change_pct": 0.88
+        "current_price": 18.87,
+        "daily_change": -0.7,
+        "daily_change_pct": -3.58
       }
     ]
   },
@@ -10243,7 +10231,7 @@
       },
       {
         "date": "2026-12-13",
-        "price": 76
+        "price": 76.8
       }
     ],
     "forecastHistoryPrices": [
@@ -10514,6 +10502,10 @@
       {
         "date": "2026-12-10",
         "price": 87.48125
+      },
+      {
+        "date": "2026-12-14",
+        "price": 86.85625
       }
     ]
   },
@@ -10528,9 +10520,9 @@
       "number_of_analysts_buy": 3,
       "number_of_analysts_sell": 1,
       "number_of_analysts_hold": 4,
-      "upside_percent": 14.28453947,
+      "upside_percent": 13.09407552,
       "consensus_recommendation": "BUY",
-      "last_rating_date": "2026-12-14"
+      "last_rating_date": "2026-12-15"
     },
     "ratings": []
   },
